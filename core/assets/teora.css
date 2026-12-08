@@ -1,0 +1,60 @@
+/*
+ * Teora core: the height of every breakpoint is reserved before the scripts
+ * load (Teora_Render prints --teora-h-d / -t / -p). Phone first, with the same
+ * limits as Teora.breakpoint(). The runtime then sets the exact value inline.
+ */
+.teora-h { height: var(--teora-h-p); }
+.teora-min-h { min-height: var(--teora-h-p); }
+@media (min-width: 768px) {
+	.teora-h { height: var(--teora-h-t); }
+	.teora-min-h { min-height: var(--teora-h-t); }
+}
+@media (min-width: 1025px) {
+	.teora-h { height: var(--teora-h-d); }
+	.teora-min-h { min-height: var(--teora-h-d); }
+}
+/* Advanced › Visibility: hidden on a device (same limits again). */
+@media (max-width: 767px) {
+	.teora-component.teora-hide-phone { display: none !important; }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+	.teora-component.teora-hide-tablet { display: none !important; }
+}
+@media (min-width: 1025px) {
+	.teora-component.teora-hide-desktop { display: none !important; }
+}
+
+/*
+ * Server-side fallback (Teora_Fallback): the content stays in the page source
+ * but out of sight; the component script replaces it when it mounts. The
+ * scripting: none block at the end shows it when scripts are off.
+ */
+.teora-fb {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+/* Poster: the first photo fills the reserved height until the script mounts. */
+.teora-component > .teora-poster {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	object-fit: cover;
+}
+
+/* Scripts off: show the fallback content instead of an empty box. */
+@media (scripting: none) {
+	.teora-fb { position: static !important; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; clip-path: none; white-space: normal; }
+	.teora-h { height: auto; }
+	.teora-component > .teora-poster { display: none; }
+	.teora-fb ul { list-style: none; margin: 0; padding: 0; }
+	.teora-fb img { display: block; max-width: 100%; height: auto; }
+}

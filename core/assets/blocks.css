@@ -1,0 +1,13 @@
+/* Block editor sidebar helpers. */
+.teora-block-media { display: flex; flex-direction: column; gap: 8px; }
+.teora-block-media img,
+.teora-block-media video { display: block; width: 100%; max-height: 140px; object-fit: cover; border-radius: 4px; background: #f0f0f1; }
+.teora-block-media-actions { display: flex; gap: 8px; align-items: center; }
+.teora-block-bp { margin: 0 0 4px; color: #757575; font-size: 11px; font-weight: 500; text-transform: uppercase; }
+.teora-block-gallery { display: flex; flex-direction: column; gap: 10px; }
+.teora-block-gallery-item { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; padding-bottom: 10px; border-bottom: 1px solid #f0f0f0; }
+.teora-block-gallery-item img { display: block; width: 56px; height: 56px; object-fit: cover; border-radius: 4px; background: #f0f0f1; }
+.teora-block-gallery-fields { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.teora-block-gallery-ref { display: block; width: 32px; height: 32px; object-fit: cover; border-radius: 4px; }
+.teora-block-devices { display: flex; gap: 4px; }
+.teora-block-devices .components-button { flex: 1; justify-content: center; }

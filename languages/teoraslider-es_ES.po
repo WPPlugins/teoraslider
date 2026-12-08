@@ -1,0 +1,3789 @@
+# Copyright (C) 2026 Teora
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TeoraSlider 1.13.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/teora\n"
+"POT-Creation-Date: 2026-12-01T18:59:38+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: teoraslider\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: teora.php:3
+msgid "TeoraSlider – Sliders, Carousels & Galleries"
+msgstr "TeoraSlider – Sliders, carruseles y galerías"
+
+#. Author of the plugin
+#: teora.php:9
+msgid "Teora"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: teora.php:4
+msgid "https://wordpress.org/plugins/teoraslider/"
+msgstr ""
+
+#. Description of the plugin
+#: teora.php:5
+msgid ""
+"Gallery of visual components. Create instances for shortcodes or use them as"
+" Gutenberg blocks and Elementor widgets."
+msgstr ""
+"Galería de componentes visuales. Crea instancias para shortcodes o úsalos "
+"como bloques de Gutenberg y widgets de Elementor."
+
+#: components/before-after/component.php:12
+msgid "Before / After"
+msgstr "Antes / Después"
+
+#: components/before-after/component.php:13
+msgid ""
+"Compare two images by dragging a divider. Horizontal or vertical, with "
+"labels, an accent glow and keyboard control."
+msgstr ""
+"Compara dos imágenes arrastrando un divisor. Horizontal o vertical, con "
+"etiquetas, un brillo de acento y control por teclado."
+
+#: components/before-after/component.php:21
+#: components/before-after/component.php:74
+#: components/hover-mask/component.php:63
+#: components/hover-mask/component.php:207
+#: components/hover-mask/component.php:217
+#: components/hover-mask/component.php:234
+#: components/hover-mask/component.php:251
+#: components/logo-carousel/component.php:70
+#: components/showcase-slider/component.php:299
+msgid "Size"
+msgstr "Tamaño"
+
+#: components/before-after/component.php:22
+#: components/card-slider/component.php:37
+#: components/depth-carousel/component.php:82
+#: components/expand-cards/component.php:60
+#: components/full-width-slider/component.php:96
+#: components/gallery-grid/component.php:40
+#: components/hero-slideshow/component.php:94
+#: components/hover-mask/component.php:64
+#: components/logo-carousel/component.php:42
+#: components/showcase-slider/component.php:118
+#: components/thumb-gallery/component.php:43
+#: components/vertical-slider/component.php:61
+msgid "Settings for the device selected in the preview."
+msgstr "Ajustes del dispositivo seleccionado en la vista previa."
+
+#: components/before-after/component.php:30
+#: components/before-after/component.php:39
+#: components/gallery-grid/component.php:35
+#: components/gallery-grid/component.php:48
+#: components/gallery-grid/component.php:49
+#: components/thumb-gallery/component.php:38
+#: components/thumb-gallery/component.php:51
+#: components/thumb-gallery/component.php:52
+msgid "Images"
+msgstr "Imágenes"
+
+#: components/before-after/component.php:31
+msgid "Before image"
+msgstr "Imagen de antes"
+
+#: components/before-after/component.php:40
+msgid "After image"
+msgstr "Imagen de después"
+
+#: components/before-after/component.php:48
+#: components/before-after/component.php:56
+#: components/before-after/component.php:65
+msgid "Labels"
+msgstr "Etiquetas"
+
+#: components/before-after/component.php:49
+msgid "Show labels"
+msgstr "Mostrar etiquetas"
+
+#: components/before-after/component.php:57
+msgid "Before label"
+msgstr "Etiqueta de antes"
+
+#: components/before-after/component.php:59
+msgid "Before"
+msgstr "Antes"
+
+#: components/before-after/component.php:66
+msgid "After label"
+msgstr "Etiqueta de después"
+
+#: components/before-after/component.php:68
+msgid "After"
+msgstr "Después"
+
+#: components/before-after/component.php:75
+#: components/depth-carousel/component.php:180
+#: components/expand-cards/component.php:171
+#: components/full-width-slider/component.php:241
+#: components/hero-slideshow/component.php:229
+#: components/hover-mask/component.php:218
+#: components/showcase-slider/component.php:277
+#: components/thumb-gallery/component.php:88
+#: components/vertical-slider/component.php:151
+msgid "Height"
+msgstr "Altura"
+
+#: components/before-after/component.php:91
+#: components/before-after/component.php:100
+#: components/before-after/component.php:112
+#: components/before-after/component.php:120
+#: components/before-after/component.php:128
+#: components/gallery-grid/component.php:183
+#: components/gallery-grid/component.php:195
+#: components/logo-carousel/component.php:146
+#: components/logo-carousel/component.php:154
+#: components/logo-carousel/component.php:167
+#: components/logo-carousel/component.php:176
+#: components/logo-carousel/component.php:184
+#: components/logo-carousel/component.php:202
+#: components/logo-carousel/component.php:211
+#: components/logo-carousel/component.php:220
+#: components/thumb-gallery/component.php:172
+#: components/thumb-gallery/component.php:184
+#: components/thumb-gallery/component.php:193
+#: components/thumb-gallery/component.php:201
+#: components/thumb-gallery/component.php:214
+msgid "Appearance"
+msgstr "Apariencia"
+
+#: components/before-after/component.php:92
+msgid "Image fit"
+msgstr "Ajuste de la imagen"
+
+#: components/before-after/component.php:94
+#: components/thumb-gallery/component.php:187
+msgid "Crop"
+msgstr "Recortar"
+
+#: components/before-after/component.php:94
+#: components/thumb-gallery/component.php:187
+msgid "Whole image"
+msgstr "Imagen completa"
+
+#: components/before-after/component.php:101
+#: components/card-slider/component.php:200
+#: components/depth-carousel/component.php:222
+#: components/expand-cards/component.php:197
+#: components/full-width-slider/component.php:248
+#: components/gallery-grid/component.php:184
+#: components/hero-slideshow/component.php:236
+#: components/logo-carousel/component.php:221
+#: components/showcase-slider/component.php:298
+#: components/vertical-slider/component.php:229
+msgid "Corner radius"
+msgstr "Radio de las esquinas"
+
+#: components/before-after/component.php:113
+msgid "Accent color"
+msgstr "Color de acento"
+
+#: components/before-after/component.php:121
+msgid "Handle color"
+msgstr "Color del tirador"
+
+#: components/before-after/component.php:129
+msgid "Line width"
+msgstr "Grosor de la línea"
+
+#: components/before-after/component.php:140
+#: components/before-after/component.php:148
+#: components/before-after/component.php:160
+#: components/vertical-slider/component.php:14
+msgid "Glow"
+msgstr "Brillo"
+
+#: components/before-after/component.php:141
+msgid "Glow color"
+msgstr "Color del brillo"
+
+#: components/before-after/component.php:149
+msgid "Glow strength"
+msgstr "Intensidad del brillo"
+
+#: components/before-after/component.php:161
+msgid "Glow spread"
+msgstr "Extensión del brillo"
+
+#: components/before-after/component.php:172
+#: components/before-after/component.php:181
+msgid "Interaction"
+msgstr "Interacción"
+
+#: components/before-after/component.php:173
+msgid "Drag direction"
+msgstr "Dirección de arrastre"
+
+#: components/before-after/component.php:175
+msgid "Left / Right"
+msgstr "Izquierda / Derecha"
+
+#: components/before-after/component.php:175
+msgid "Top / Bottom"
+msgstr "Arriba / Abajo"
+
+#: components/before-after/component.php:182
+msgid "Start position"
+msgstr "Posición inicial"
+
+#: components/before-after/component.php:189
+msgid "Where the divider sits when the page loads."
+msgstr "Dónde queda el divisor al cargar la página."
+
+#: components/card-slider/component.php:14
+msgid "Caribbean"
+msgstr "Caribe"
+
+#: components/card-slider/component.php:14
+msgid "Golden hours on a palm-lined shore"
+msgstr "Horas doradas en una orilla de palmeras"
+
+#: components/card-slider/component.php:15
+msgid "Indian Ocean"
+msgstr "Océano Índico"
+
+#: components/card-slider/component.php:15
+msgid "A bay you can only take in from above"
+msgstr "Una bahía que solo se abarca desde el aire"
+
+#: components/card-slider/component.php:16
+#: components/depth-carousel/component.php:20
+#: components/expand-cards/component.php:16
+#: components/full-width-slider/component.php:17
+msgid "Mediterranean"
+msgstr "Mediterráneo"
+
+#: components/card-slider/component.php:16
+msgid "The cove at the end of the cliff path"
+msgstr "La cala al final del sendero del acantilado"
+
+#: components/card-slider/component.php:17
+msgid "Pacific"
+msgstr "Pacífico"
+
+#: components/card-slider/component.php:17
+msgid "Surf mornings under the palms"
+msgstr "Mañanas de surf bajo las palmeras"
+
+#: components/card-slider/component.php:18
+msgid "Maldives"
+msgstr "Maldivas"
+
+#: components/card-slider/component.php:18
+msgid "Collecting shells on a quiet morning"
+msgstr "Recogiendo conchas en una mañana tranquila"
+
+#: components/card-slider/component.php:23
+msgid "Card Slider"
+msgstr "Slider de tarjetas"
+
+#: components/card-slider/component.php:24
+msgid ""
+"Card slider: one large card in the centre with its neighbours peeking in. "
+"Clicking a side card grows it into the centre, with a glow on hover."
+msgstr ""
+"Slider de tarjetas: una tarjeta grande en el centro con sus vecinas "
+"asomando. Al hacer clic en una tarjeta lateral, crece hasta el centro, con "
+"un brillo al pasar el cursor."
+
+#: components/card-slider/component.php:32
+#: components/card-slider/component.php:45
+#: components/card-slider/component.php:46
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:77
+#: components/depth-carousel/component.php:96
+#: components/depth-carousel/component.php:97
+#: components/full-width-slider/component.php:83
+#: components/full-width-slider/component.php:85
+#: components/full-width-slider/component.php:108
+#: components/full-width-slider/component.php:109
+#: components/hero-slideshow/component.php:81
+#: components/hero-slideshow/component.php:83
+#: components/hero-slideshow/component.php:106
+#: components/hero-slideshow/component.php:107
+#: components/showcase-slider/component.php:105
+#: components/showcase-slider/component.php:107
+#: components/showcase-slider/component.php:133
+#: components/showcase-slider/component.php:134
+#: components/vertical-slider/component.php:56
+#: components/vertical-slider/component.php:72
+#: components/vertical-slider/component.php:73
+msgid "Slides"
+msgstr "Diapositivas"
+
+#: components/card-slider/component.php:33
+#: components/depth-carousel/component.php:78
+#: components/expand-cards/component.php:56
+msgid "Order of the cards. Drag to reorder."
+msgstr "Orden de las tarjetas. Arrastra para reordenar."
+
+#: components/card-slider/component.php:36
+#: components/card-slider/component.php:118
+#: components/card-slider/component.php:136
+#: components/card-slider/component.php:151
+#: components/card-slider/component.php:168
+#: components/depth-carousel/component.php:29
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:81
+#: components/depth-carousel/component.php:184
+#: components/expand-cards/component.php:26
+#: components/expand-cards/component.php:59
+#: components/expand-cards/component.php:175
+#: components/full-width-slider/component.php:95
+#: components/full-width-slider/component.php:241
+#: components/full-width-slider/component.php:242
+#: components/full-width-slider/component.php:243
+#: components/full-width-slider/component.php:247
+#: components/gallery-grid/component.php:39
+#: components/gallery-grid/component.php:115
+#: components/gallery-grid/component.php:132
+#: components/gallery-grid/component.php:149
+#: components/gallery-grid/component.php:166
+#: components/hero-slideshow/component.php:93
+#: components/hero-slideshow/component.php:229
+#: components/hero-slideshow/component.php:230
+#: components/hero-slideshow/component.php:231
+#: components/hero-slideshow/component.php:235
+#: components/logo-carousel/component.php:41
+#: components/logo-carousel/component.php:95
+#: components/logo-carousel/component.php:112
+#: components/logo-carousel/component.php:129
+#: components/showcase-slider/component.php:117
+#: components/showcase-slider/component.php:277
+#: components/showcase-slider/component.php:281
+#: components/showcase-slider/component.php:296
+#: components/showcase-slider/component.php:297
+#: components/showcase-slider/component.php:298
+#: components/thumb-gallery/component.php:42
+#: components/thumb-gallery/component.php:87
+#: components/thumb-gallery/component.php:104
+#: components/thumb-gallery/component.php:121
+#: components/vertical-slider/component.php:26
+#: components/vertical-slider/component.php:54
+#: components/vertical-slider/component.php:60
+#: components/vertical-slider/component.php:155
+#: components/vertical-slider/component.php:173
+msgid "Size and spacing"
+msgstr "Tamaño y espaciado"
+
+#: components/card-slider/component.php:51
+#: components/depth-carousel/component.php:102
+#: components/hover-mask/component.php:149
+#: components/hover-mask/component.php:153
+#: components/showcase-slider/component.php:143
+#: components/vertical-slider/component.php:54
+#: components/vertical-slider/component.php:78
+#: components/vertical-slider/component.php:207
+#: components/vertical-slider/component.php:216
+#: core/class-teora-components.php:183
+msgid "Title"
+msgstr "Título"
+
+#: components/card-slider/component.php:55
+msgid "Tag"
+msgstr "Etiqueta"
+
+#: components/card-slider/component.php:59
+#: components/depth-carousel/component.php:110
+#: components/expand-cards/component.php:94
+#: components/logo-carousel/component.php:65
+#: components/showcase-slider/component.php:155
+#: components/vertical-slider/component.php:92
+msgid "Link"
+msgstr "Enlace"
+
+#: components/card-slider/component.php:64
+#: components/depth-carousel/component.php:115
+#: components/expand-cards/component.php:104
+#: components/full-width-slider/component.php:135
+#: components/hero-slideshow/component.php:116
+#: components/showcase-slider/component.php:160
+#: components/vertical-slider/component.php:97
+msgid "Focus"
+msgstr "Encuadre"
+
+#: components/card-slider/component.php:66
+#: components/depth-carousel/component.php:117
+#: components/expand-cards/component.php:106
+#: components/full-width-slider/component.php:137
+#: components/full-width-slider/component.php:169
+#: components/hero-slideshow/component.php:118
+#: components/hero-slideshow/component.php:182
+#: components/hover-mask/component.php:273
+#: components/hover-mask/component.php:282
+#: components/showcase-slider/component.php:162
+#: components/showcase-slider/component.php:194
+#: components/vertical-slider/component.php:99
+msgid "Center"
+msgstr "Centro"
+
+#: components/card-slider/component.php:66
+#: components/depth-carousel/component.php:117
+#: components/expand-cards/component.php:106
+#: components/full-width-slider/component.php:137
+#: components/full-width-slider/component.php:178
+#: components/hero-slideshow/component.php:118
+#: components/hero-slideshow/component.php:191
+#: components/hover-mask/component.php:282
+#: components/showcase-slider/component.php:162
+#: components/vertical-slider/component.php:99
+msgid "Top"
+msgstr "Arriba"
+
+#: components/card-slider/component.php:66
+#: components/depth-carousel/component.php:117
+#: components/expand-cards/component.php:106
+#: components/full-width-slider/component.php:137
+#: components/full-width-slider/component.php:178
+#: components/hero-slideshow/component.php:118
+#: components/hero-slideshow/component.php:191
+#: components/hero-slideshow/component.php:277
+#: components/hover-mask/component.php:282
+#: components/showcase-slider/component.php:162
+#: components/showcase-slider/component.php:203
+#: components/vertical-slider/component.php:99
+msgid "Bottom"
+msgstr "Abajo"
+
+#: components/card-slider/component.php:66
+#: components/depth-carousel/component.php:117
+#: components/expand-cards/component.php:106
+#: components/full-width-slider/component.php:137
+#: components/full-width-slider/component.php:169
+#: components/hero-slideshow/component.php:118
+#: components/hero-slideshow/component.php:182
+#: components/hero-slideshow/component.php:277
+#: components/hover-mask/component.php:273
+#: components/showcase-slider/component.php:162
+#: components/showcase-slider/component.php:194
+#: components/vertical-slider/component.php:99
+#: components/vertical-slider/component.php:130
+msgid "Left"
+msgstr "Izquierda"
+
+#: components/card-slider/component.php:66
+#: components/depth-carousel/component.php:117
+#: components/expand-cards/component.php:106
+#: components/full-width-slider/component.php:137
+#: components/full-width-slider/component.php:169
+#: components/hero-slideshow/component.php:118
+#: components/showcase-slider/component.php:162
+#: components/vertical-slider/component.php:99
+#: components/vertical-slider/component.php:130
+msgid "Right"
+msgstr "Derecha"
+
+#: components/card-slider/component.php:70
+msgid ""
+"Focus: the part of the photo that stays visible when the card crops it."
+msgstr ""
+"Encuadre: la parte de la foto que sigue visible cuando la tarjeta la "
+"recorta."
+
+#: components/card-slider/component.php:88
+#: components/depth-carousel/component.php:139
+#: components/full-width-slider/component.php:161
+#: components/showcase-slider/component.php:186
+#: components/vertical-slider/component.php:122
+msgid "Add slides"
+msgstr "Añadir diapositivas"
+
+#: components/card-slider/component.php:93
+#: components/card-slider/component.php:101
+#: components/card-slider/component.php:109
+msgid "Card text"
+msgstr "Texto de la tarjeta"
+
+#: components/card-slider/component.php:94
+msgid "Show tag"
+msgstr "Mostrar etiqueta"
+
+#: components/card-slider/component.php:102
+#: components/gallery-grid/component.php:224
+msgid "Show title"
+msgstr "Mostrar título"
+
+#: components/card-slider/component.php:110
+msgid "Link text"
+msgstr "Texto del enlace"
+
+#: components/card-slider/component.php:112
+msgid "View the story"
+msgstr "Ver la historia"
+
+#: components/card-slider/component.php:113
+msgid ""
+"Shown next to the arrow on hover. Empty: the arrow only appears on cards "
+"with a link."
+msgstr ""
+"Se muestra junto a la flecha al pasar el cursor. Vacío: la flecha solo "
+"aparece en las tarjetas con enlace."
+
+#: components/card-slider/component.php:119
+msgid "Card width"
+msgstr "Ancho de la tarjeta"
+
+#: components/card-slider/component.php:126
+msgid "Width of the centre card relative to the slider."
+msgstr "Ancho de la tarjeta central respecto al slider."
+
+#: components/card-slider/component.php:137
+msgid "Aspect ratio"
+msgstr "Proporción"
+
+#: components/card-slider/component.php:139
+msgid "21:9"
+msgstr ""
+
+#: components/card-slider/component.php:139
+msgid "2:1"
+msgstr ""
+
+#: components/card-slider/component.php:139
+#: components/depth-carousel/component.php:187
+#: components/thumb-gallery/component.php:142
+#: components/vertical-slider/component.php:176
+msgid "16:9"
+msgstr ""
+
+#: components/card-slider/component.php:139
+#: components/depth-carousel/component.php:187
+#: components/thumb-gallery/component.php:142
+#: components/vertical-slider/component.php:176
+msgid "4:3"
+msgstr ""
+
+#: components/card-slider/component.php:139
+#: components/depth-carousel/component.php:187
+#: components/thumb-gallery/component.php:142
+#: components/vertical-slider/component.php:176
+msgid "1:1"
+msgstr ""
+
+#: components/card-slider/component.php:141
+msgid "Every card has the same size; the photo fills it."
+msgstr "Todas las tarjetas tienen el mismo tamaño; la foto las llena."
+
+#: components/card-slider/component.php:152
+#: components/depth-carousel/component.php:196
+#: components/expand-cards/component.php:191
+#: components/gallery-grid/component.php:167
+#: components/showcase-slider/component.php:296
+msgid "Gap"
+msgstr "Separación"
+
+#: components/card-slider/component.php:169
+#: components/depth-carousel/component.php:231
+#: components/hover-mask/component.php:307
+#: components/showcase-slider/component.php:313
+#: components/vertical-slider/component.php:187
+msgid "Title size"
+msgstr "Tamaño del título"
+
+#: components/card-slider/component.php:186
+#: components/card-slider/component.php:199
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:222
+#: components/depth-carousel/component.php:226
+#: components/expand-cards/component.php:55
+#: components/expand-cards/component.php:72
+#: components/expand-cards/component.php:73
+msgid "Cards"
+msgstr "Tarjetas"
+
+#: components/card-slider/component.php:187
+msgid "Side card height"
+msgstr "Altura de las tarjetas laterales"
+
+#: components/card-slider/component.php:194
+msgid "Height of the side cards relative to the centre one."
+msgstr "Altura de las tarjetas laterales respecto a la central."
+
+#: components/card-slider/component.php:211
+#: components/card-slider/component.php:219
+#: components/card-slider/component.php:228
+msgid "Hover glow"
+msgstr "Brillo al pasar el cursor"
+
+#: components/card-slider/component.php:212
+msgid "Glow on hover"
+msgstr "Brillo al pasar el cursor"
+
+#: components/card-slider/component.php:220
+msgid "Left color"
+msgstr "Color izquierdo"
+
+#: components/card-slider/component.php:229
+msgid "Right color"
+msgstr "Color derecho"
+
+#: components/card-slider/component.php:237
+#: components/card-slider/component.php:246
+#: components/full-width-slider/component.php:83
+#: components/full-width-slider/component.php:89
+#: components/full-width-slider/component.php:181
+#: components/full-width-slider/component.php:182
+#: components/full-width-slider/component.php:186
+#: components/full-width-slider/component.php:193
+#: components/showcase-slider/component.php:105
+#: components/showcase-slider/component.php:111
+#: components/showcase-slider/component.php:206
+#: components/showcase-slider/component.php:210
+#: components/showcase-slider/component.php:217
+#: components/showcase-slider/component.php:221
+#: components/showcase-slider/component.php:228
+#: components/showcase-slider/component.php:229
+msgid "Navigation"
+msgstr "Navegación"
+
+#: components/card-slider/component.php:238
+#: components/hero-slideshow/component.php:206
+#: components/vertical-slider/component.php:138
+msgid "Counter"
+msgstr "Contador"
+
+#: components/card-slider/component.php:241
+msgid "Pill with arrows and \"2 / 5\" below the slider."
+msgstr "Píldora con flechas y \"2 / 5\" debajo del slider."
+
+#: components/card-slider/component.php:247
+msgid "Counter theme"
+msgstr "Tema del contador"
+
+#: components/card-slider/component.php:249
+#: components/gallery-grid/component.php:198
+#: components/thumb-gallery/component.php:217
+msgid "Dark"
+msgstr "Oscuro"
+
+#: components/card-slider/component.php:249
+#: components/full-width-slider/component.php:274
+#: components/gallery-grid/component.php:198
+#: components/hero-slideshow/component.php:252
+#: components/showcase-slider/component.php:321
+#: components/thumb-gallery/component.php:217
+msgid "Light"
+msgstr "Claro"
+
+#: components/card-slider/component.php:256
+#: components/card-slider/component.php:264
+#: components/card-slider/component.php:276
+#: components/card-slider/component.php:285
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:243
+#: components/depth-carousel/component.php:252
+#: components/depth-carousel/component.php:265
+#: components/depth-carousel/component.php:278
+#: components/depth-carousel/component.php:287
+#: components/depth-carousel/component.php:296
+#: components/expand-cards/component.php:269
+#: components/expand-cards/component.php:281
+#: components/gallery-grid/component.php:239
+#: components/gallery-grid/component.php:248
+#: components/gallery-grid/component.php:261
+#: components/hover-mask/component.php:363
+#: components/hover-mask/component.php:375
+#: components/logo-carousel/component.php:233
+#: components/logo-carousel/component.php:242
+#: components/logo-carousel/component.php:254
+#: components/thumb-gallery/component.php:223
+#: components/thumb-gallery/component.php:232
+#: components/thumb-gallery/component.php:245
+#: components/thumb-gallery/component.php:255
+#: components/vertical-slider/component.php:299
+#: components/vertical-slider/component.php:311
+#: components/vertical-slider/component.php:324
+#: components/vertical-slider/component.php:332
+#: components/vertical-slider/component.php:341
+#: components/vertical-slider/component.php:350
+msgid "Motion"
+msgstr "Movimiento"
+
+#: components/card-slider/component.php:257
+#: components/depth-carousel/component.php:145
+#: components/full-width-slider/component.php:240
+#: components/showcase-slider/component.php:276
+#: components/vertical-slider/component.php:325
+msgid "Loop"
+msgstr "Bucle"
+
+#: components/card-slider/component.php:265
+#: components/full-width-slider/component.php:207
+#: components/showcase-slider/component.php:244
+#: components/vertical-slider/component.php:300
+msgid "Transition speed"
+msgstr "Velocidad de la transición"
+
+#: components/card-slider/component.php:277
+#: components/depth-carousel/component.php:288
+#: components/full-width-slider/component.php:226
+#: components/showcase-slider/component.php:262
+#: components/thumb-gallery/component.php:224
+#: components/vertical-slider/component.php:342
+msgid "Autoplay"
+msgstr "Reproducción automática"
+
+#: components/card-slider/component.php:280
+#: components/depth-carousel/component.php:291
+#: components/vertical-slider/component.php:345
+msgid "Pauses while the cursor is over it and when off screen."
+msgstr "Se pausa mientras el cursor está encima y cuando no está en pantalla."
+
+#: components/card-slider/component.php:286
+#: components/depth-carousel/component.php:297
+#: components/gallery-grid/component.php:249
+#: components/thumb-gallery/component.php:233
+#: components/vertical-slider/component.php:351
+msgid "Interval"
+msgstr "Intervalo"
+
+#: components/depth-carousel/component.php:14
+msgid "Palm Sunset"
+msgstr "Atardecer entre palmeras"
+
+#: components/depth-carousel/component.php:14
+msgid "Caribbean · Dusk"
+msgstr "Caribe · Anochecer"
+
+#: components/depth-carousel/component.php:15
+msgid "Green Cliffs"
+msgstr "Acantilados verdes"
+
+#: components/depth-carousel/component.php:15
+msgid "Coastline"
+msgstr "Litoral"
+
+#: components/depth-carousel/component.php:16
+#: components/gallery-grid/component.php:15
+msgid "Shells"
+msgstr "Conchas"
+
+#: components/depth-carousel/component.php:16
+msgid "Still life"
+msgstr "Bodegón"
+
+#: components/depth-carousel/component.php:17
+msgid "The Pier"
+msgstr "El muelle"
+
+#: components/depth-carousel/component.php:17
+#: components/full-width-slider/component.php:16
+msgid "Golden hour"
+msgstr "Hora dorada"
+
+#: components/depth-carousel/component.php:18
+msgid "Sea Stacks"
+msgstr "Farallones"
+
+#: components/depth-carousel/component.php:18
+#: components/expand-cards/component.php:14
+msgid "Pacific coast"
+msgstr "Costa del Pacífico"
+
+#: components/depth-carousel/component.php:19
+#: components/gallery-grid/component.php:18
+msgid "Breakers"
+msgstr "Rompientes"
+
+#: components/depth-carousel/component.php:19
+#: components/vertical-slider/component.php:15
+msgid "Surf"
+msgstr "Surf"
+
+#: components/depth-carousel/component.php:20
+msgid "Hidden Cove"
+msgstr "Cala escondida"
+
+#: components/depth-carousel/component.php:21
+msgid "Moonlight"
+msgstr "Luz de luna"
+
+#: components/depth-carousel/component.php:21
+msgid "Night"
+msgstr "Noche"
+
+#: components/depth-carousel/component.php:67
+msgid "Depth Carousel"
+msgstr "Carrusel 3D"
+
+#: components/depth-carousel/component.php:68
+msgid ""
+"3D carousel with momentum: cards turn, shrink and move back with their "
+"distance from the centre, and the edges fade under a frosted blur. Drag, "
+"swipe or scroll it."
+msgstr ""
+"Carrusel 3D con inercia: las tarjetas giran, se encogen y se alejan según su"
+" distancia al centro, y los bordes se difuminan bajo un desenfoque "
+"esmerilado. Arrástralo, deslízalo o desplázalo."
+
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:144
+#: components/depth-carousel/component.php:153
+#: components/depth-carousel/component.php:166
+#: components/depth-carousel/component.php:175
+#: components/expand-cards/component.php:136
+#: components/expand-cards/component.php:137
+#: components/expand-cards/component.php:151
+#: components/expand-cards/component.php:161
+#: components/full-width-slider/component.php:83
+#: components/full-width-slider/component.php:166
+#: components/full-width-slider/component.php:175
+#: components/hero-slideshow/component.php:81
+#: components/hero-slideshow/component.php:179
+#: components/hero-slideshow/component.php:188
+#: components/showcase-slider/component.php:105
+#: components/showcase-slider/component.php:191
+#: components/showcase-slider/component.php:200
+#: components/vertical-slider/component.php:127
+#: components/vertical-slider/component.php:137
+#: components/vertical-slider/component.php:146
+msgid "Layout"
+msgstr "Diseño"
+
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:167
+#: components/depth-carousel/component.php:231
+#: components/depth-carousel/component.php:235
+#: components/gallery-grid/component.php:107
+msgid "Captions"
+msgstr "Leyendas"
+
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:85
+#: components/depth-carousel/component.php:197
+#: components/depth-carousel/component.php:198
+#: components/depth-carousel/component.php:199
+#: components/depth-carousel/component.php:200
+#: components/depth-carousel/component.php:201
+msgid "Depth"
+msgstr "Profundidad"
+
+#: components/depth-carousel/component.php:75
+#: components/depth-carousel/component.php:88
+#: components/depth-carousel/component.php:202
+#: components/depth-carousel/component.php:205
+#: components/hover-mask/component.php:252
+msgid "Edge blur"
+msgstr "Desenfoque de los bordes"
+
+#: components/depth-carousel/component.php:86
+msgid "How the cards change with their distance from the centre."
+msgstr "Cómo cambian las tarjetas según su distancia al centro."
+
+#: components/depth-carousel/component.php:89
+msgid "Frosted blur over both edges of the carousel."
+msgstr "Desenfoque esmerilado sobre los dos bordes del carrusel."
+
+#: components/depth-carousel/component.php:106
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: components/depth-carousel/component.php:121
+msgid ""
+"Links open from the card in the centre; clicking a side card brings it to "
+"the centre. Focus: the part of the photo kept in view."
+msgstr ""
+"Los enlaces se abren desde la tarjeta central; al hacer clic en una tarjeta "
+"lateral, pasa al centro. Encuadre: la parte de la foto que se mantiene a la "
+"vista."
+
+#: components/depth-carousel/component.php:148
+msgid "Endless strip. Works best with 5 cards or more."
+msgstr "Tira infinita. Funciona mejor con 5 tarjetas o más."
+
+#: components/depth-carousel/component.php:154
+msgid "Start at"
+msgstr "Empezar en"
+
+#: components/depth-carousel/component.php:161
+msgid "Number of the card in the centre at first."
+msgstr "Número de la tarjeta que aparece primero en el centro."
+
+#: components/depth-carousel/component.php:170
+msgid "Title and subtitle on the card in the centre."
+msgstr "Título y subtítulo en la tarjeta central."
+
+#: components/depth-carousel/component.php:176
+#: components/full-width-slider/component.php:181
+#: components/hero-slideshow/component.php:224
+#: components/showcase-slider/component.php:206
+#: components/thumb-gallery/component.php:215
+msgid "Arrows"
+msgstr "Flechas"
+
+#: components/depth-carousel/component.php:185
+msgid "Card ratio"
+msgstr "Proporción de las tarjetas"
+
+#: components/depth-carousel/component.php:187
+msgid "2:3"
+msgstr ""
+
+#: components/depth-carousel/component.php:187
+msgid "3:4"
+msgstr ""
+
+#: components/depth-carousel/component.php:187
+#: components/vertical-slider/component.php:176
+msgid "4:5"
+msgstr ""
+
+#: components/depth-carousel/component.php:189
+msgid "Width to height. The card takes most of the height."
+msgstr "Ancho por alto. La tarjeta ocupa casi toda la altura."
+
+#: components/depth-carousel/component.php:196
+msgid "Space between cards. Negative values overlap them."
+msgstr "Espacio entre tarjetas. Los valores negativos las superponen."
+
+#: components/depth-carousel/component.php:197
+msgid "Perspective"
+msgstr "Perspectiva"
+
+#: components/depth-carousel/component.php:197
+msgid "Lower values exaggerate the 3D."
+msgstr "Los valores bajos exageran el 3D."
+
+#: components/depth-carousel/component.php:198
+#: components/hover-mask/component.php:376
+msgid "Rotation"
+msgstr "Rotación"
+
+#: components/depth-carousel/component.php:198
+msgid "How much the side cards turn toward the centre."
+msgstr "Cuánto giran las tarjetas laterales hacia el centro."
+
+#: components/depth-carousel/component.php:199
+msgid "Side scale"
+msgstr "Escala lateral"
+
+#: components/depth-carousel/component.php:199
+msgid "Size of each card relative to the one closer to the centre."
+msgstr "Tamaño de cada tarjeta respecto a la que está más cerca del centro."
+
+#: components/depth-carousel/component.php:200
+msgid "How far back each step from the centre goes."
+msgstr "Cuánto se aleja cada paso desde el centro."
+
+#: components/depth-carousel/component.php:201
+msgid "Side dimming"
+msgstr "Oscurecido lateral"
+
+#: components/depth-carousel/component.php:202
+msgid "Blur"
+msgstr "Desenfoque"
+
+#: components/depth-carousel/component.php:206
+msgid "Width"
+msgstr "Ancho"
+
+#: components/depth-carousel/component.php:214
+msgid "Width of each blurred edge, relative to the carousel."
+msgstr "Ancho de cada borde desenfocado, respecto al carrusel."
+
+#: components/depth-carousel/component.php:227
+#: components/showcase-slider/component.php:302
+#: components/vertical-slider/component.php:266
+msgid "Shadow"
+msgstr "Sombra"
+
+#: components/depth-carousel/component.php:236
+#: components/expand-cards/component.php:63
+#: components/expand-cards/component.php:231
+#: components/expand-cards/component.php:232
+#: components/expand-cards/component.php:236
+#: components/expand-cards/component.php:246
+#: components/full-width-slider/component.php:122
+#: components/full-width-slider/component.php:308
+#: components/hero-slideshow/component.php:50
+#: components/hero-slideshow/component.php:81
+#: components/hero-slideshow/component.php:87
+#: components/hero-slideshow/component.php:153
+#: components/hero-slideshow/component.php:154
+#: components/hero-slideshow/component.php:162
+#: components/hero-slideshow/component.php:171
+#: components/hero-slideshow/component.php:255
+#: components/hover-mask/component.php:139
+#: components/hover-mask/component.php:148
+#: components/hover-mask/component.php:159
+#: components/hover-mask/component.php:168
+#: components/hover-mask/component.php:169
+#: components/hover-mask/component.php:172
+#: components/showcase-slider/component.php:147
+#: components/showcase-slider/component.php:326
+#: components/vertical-slider/component.php:200
+msgid "Text"
+msgstr "Texto"
+
+#: components/depth-carousel/component.php:244
+msgid "Snap to cards"
+msgstr "Ajustar a las tarjetas"
+
+#: components/depth-carousel/component.php:247
+msgid "Always settle with a card in the centre. Off: the strip glides freely."
+msgstr ""
+"Se detiene siempre con una tarjeta en el centro. Desactivado: la tira se "
+"desliza libremente."
+
+#: components/depth-carousel/component.php:253
+msgid "Momentum"
+msgstr "Inercia"
+
+#: components/depth-carousel/component.php:260
+msgid ""
+"How long the strip keeps gliding after a flick. 0 stops it where you let go."
+msgstr ""
+"Cuánto sigue deslizándose la tira tras un impulso. 0 la detiene donde la "
+"sueltas."
+
+#: components/depth-carousel/component.php:266
+msgid "Settle speed"
+msgstr "Velocidad de ajuste"
+
+#: components/depth-carousel/component.php:273
+msgid "Time to reach a card after a click, an arrow or a snap."
+msgstr ""
+"Tiempo para llegar a una tarjeta tras un clic, una flecha o un ajuste."
+
+#: components/depth-carousel/component.php:279
+#: components/vertical-slider/component.php:333
+msgid "Mouse wheel"
+msgstr "Rueda del ratón"
+
+#: components/depth-carousel/component.php:282
+msgid ""
+"The vertical wheel moves the carousel too (at the ends without Loop the page"
+" scrolls again). Horizontal trackpad scrolling always works."
+msgstr ""
+"La rueda vertical también mueve el carrusel (en los extremos, sin Bucle, la "
+"página vuelve a desplazarse). El desplazamiento horizontal del trackpad "
+"siempre funciona."
+
+#: components/expand-cards/component.php:14
+msgid "Walk the edge of the continent"
+msgstr "Camina por el borde del continente"
+
+#: components/expand-cards/component.php:14
+msgid ""
+"Sea stacks, tide pools and a fog that lifts by noon. Guided coastal hikes "
+"run all year."
+msgstr ""
+"Farallones, pozas de marea y una niebla que se levanta al mediodía. Rutas "
+"guiadas por la costa todo el año."
+
+#: components/expand-cards/component.php:15
+msgid "Highlands"
+msgstr "Tierras altas"
+
+#: components/expand-cards/component.php:15
+msgid "Cliffs that drop into the sea"
+msgstr "Acantilados que caen al mar"
+
+#: components/expand-cards/component.php:15
+msgid ""
+"Trails above the surf, with views that stretch for miles on a clear day."
+msgstr ""
+"Senderos sobre las olas, con vistas que llegan a kilómetros en un día "
+"despejado."
+
+#: components/expand-cards/component.php:16
+msgid "Swim where the boats cannot reach"
+msgstr "Nada donde no llegan los barcos"
+
+#: components/expand-cards/component.php:16
+msgid "Clear water, white rock and a beach you share with almost no one."
+msgstr "Agua clara, roca blanca y una playa que casi no compartes con nadie."
+
+#: components/expand-cards/component.php:17
+#: components/gallery-grid/component.php:12
+#: components/gallery-grid/component.php:13
+#: components/gallery-grid/component.php:19
+#: components/gallery-grid/component.php:21
+msgid "Sunsets"
+msgstr "Atardeceres"
+
+#: components/expand-cards/component.php:17
+msgid "End every day on the pier"
+msgstr "Termina cada día en el muelle"
+
+#: components/expand-cards/component.php:17
+msgid "Front-row seats for the evening show, every night of your stay."
+msgstr ""
+"Asientos de primera fila para el espectáculo de la tarde, todas las noches "
+"de tu estancia."
+
+#: components/expand-cards/component.php:18
+msgid "Night tours"
+msgstr "Tours nocturnos"
+
+#: components/expand-cards/component.php:18
+msgid "The beach after dark"
+msgstr "La playa al caer la noche"
+
+#: components/expand-cards/component.php:18
+msgid ""
+"Guided walks under the full moon, when the shore turns silver and quiet."
+msgstr ""
+"Paseos guiados bajo la luna llena, cuando la orilla se vuelve plateada y "
+"silenciosa."
+
+#: components/expand-cards/component.php:46
+msgid "Expand Cards"
+msgstr "Tarjetas expandibles"
+
+#: components/expand-cards/component.php:47
+msgid ""
+"Expanding image cards: the selected card grows wide and reveals its "
+"headline, text and button. A vertical accordion on phones."
+msgstr ""
+"Tarjetas de imagen que se expanden: la tarjeta seleccionada se ensancha y "
+"muestra su titular, su texto y su botón. Un acordeón vertical en móviles."
+
+#: components/expand-cards/component.php:64
+#: components/full-width-slider/component.php:100
+#: components/hero-slideshow/component.php:98
+#: components/showcase-slider/component.php:125
+msgid "Sizes for the device selected in the preview."
+msgstr "Tamaños del dispositivo seleccionado en la vista previa."
+
+#: components/expand-cards/component.php:78
+#: core/class-teora-components.php:187
+msgid "Category"
+msgstr "Categoría"
+
+#: components/expand-cards/component.php:82
+#: components/full-width-slider/component.php:118
+#: components/hero-slideshow/component.php:149
+msgid "Headline"
+msgstr "Titular"
+
+#: components/expand-cards/component.php:86
+msgid "Description"
+msgstr "Descripción"
+
+#: components/expand-cards/component.php:90
+msgid "Button label"
+msgstr "Texto del botón"
+
+#: components/expand-cards/component.php:99
+msgid "Tint"
+msgstr "Tinte"
+
+#: components/expand-cards/component.php:110
+msgid ""
+"With a link, the open card is a link as a whole. Tint: a color laid over the"
+" photo (strength in the Style tab). Focus: the part of the photo kept in "
+"view when the card is narrow."
+msgstr ""
+"Con un enlace, toda la tarjeta abierta es un enlace. Tinte: un color sobre "
+"la foto (su intensidad está en la pestaña Estilo). Encuadre: la parte de la "
+"foto que se mantiene a la vista cuando la tarjeta es estrecha."
+
+#: components/expand-cards/component.php:131
+msgid "Add cards"
+msgstr "Añadir tarjetas"
+
+#: components/expand-cards/component.php:139
+msgid "Row"
+msgstr "Fila"
+
+#: components/expand-cards/component.php:139
+msgid "Accordion"
+msgstr "Acordeón"
+
+#: components/expand-cards/component.php:141
+msgid ""
+"Row: cards side by side, the open one wider. Accordion: cards stacked, the "
+"open one taller."
+msgstr ""
+"Fila: tarjetas una junto a otra, la abierta más ancha. Acordeón: tarjetas "
+"apiladas, la abierta más alta."
+
+#: components/expand-cards/component.php:152
+msgid "Open on"
+msgstr "Abrir con"
+
+#: components/expand-cards/component.php:154
+msgid "Click"
+msgstr "Clic"
+
+#: components/expand-cards/component.php:154
+#: components/gallery-grid/component.php:205
+#: components/gallery-grid/component.php:214
+#: components/gallery-grid/component.php:223
+#: components/gallery-grid/component.php:231
+msgid "Hover"
+msgstr "Pasar el cursor"
+
+#: components/expand-cards/component.php:156
+msgid "Hover only applies to mouse; touch screens always open on tap."
+msgstr ""
+"Pasar el cursor solo funciona con ratón; en pantallas táctiles siempre se "
+"abre al tocar."
+
+#: components/expand-cards/component.php:162
+msgid "Open first"
+msgstr "Abierta al inicio"
+
+#: components/expand-cards/component.php:169
+msgid "Number of the card that starts open."
+msgstr "Número de la tarjeta que empieza abierta."
+
+#: components/expand-cards/component.php:171
+msgid "Row: height of the cards. Accordion: height of the open card."
+msgstr "Fila: altura de las tarjetas. Acordeón: altura de la tarjeta abierta."
+
+#: components/expand-cards/component.php:176
+msgid "Open card width"
+msgstr "Ancho de la tarjeta abierta"
+
+#: components/expand-cards/component.php:183
+msgid "Row layout. Share of the row taken by the open card."
+msgstr "Diseño en fila. Parte de la fila que ocupa la tarjeta abierta."
+
+#: components/expand-cards/component.php:190
+msgid "Closed card height"
+msgstr "Altura de las tarjetas cerradas"
+
+#: components/expand-cards/component.php:190
+msgid "Accordion layout."
+msgstr "Diseño en acordeón."
+
+#: components/expand-cards/component.php:192
+msgid "Inner padding"
+msgstr "Relleno interior"
+
+#: components/expand-cards/component.php:196
+#: components/expand-cards/component.php:208
+#: components/expand-cards/component.php:221
+msgid "Card style"
+msgstr "Estilo de las tarjetas"
+
+#: components/expand-cards/component.php:209
+msgid "Tint strength"
+msgstr "Intensidad del tinte"
+
+#: components/expand-cards/component.php:216
+msgid ""
+"How strongly the card tint covers closed cards. The open card shows half of "
+"it."
+msgstr ""
+"Cuánto cubre el tinte las tarjetas cerradas. La tarjeta abierta muestra la "
+"mitad."
+
+#: components/expand-cards/component.php:222
+msgid "Bottom shade"
+msgstr "Sombreado inferior"
+
+#: components/expand-cards/component.php:229
+msgid "Dark gradient behind the text, for legibility."
+msgstr "Degradado oscuro detrás del texto, para que se lea bien."
+
+#: components/expand-cards/component.php:231
+#: components/full-width-slider/component.php:266
+#: components/hero-slideshow/component.php:244
+msgid "Headline size"
+msgstr "Tamaño del titular"
+
+#: components/expand-cards/component.php:232
+msgid "Description size"
+msgstr "Tamaño de la descripción"
+
+#: components/expand-cards/component.php:237
+#: components/full-width-slider/component.php:272
+#: components/hero-slideshow/component.php:250
+msgid "Headline weight"
+msgstr "Grosor del titular"
+
+#: components/expand-cards/component.php:239
+#: components/full-width-slider/component.php:274
+#: components/hero-slideshow/component.php:252
+#: components/showcase-slider/component.php:321
+#: components/vertical-slider/component.php:210
+msgid "Regular"
+msgstr "Normal"
+
+#: components/expand-cards/component.php:239
+#: components/hero-slideshow/component.php:252
+#: components/showcase-slider/component.php:321
+#: components/vertical-slider/component.php:210
+msgid "Medium"
+msgstr "Medio"
+
+#: components/expand-cards/component.php:239
+#: components/full-width-slider/component.php:274
+#: components/hero-slideshow/component.php:252
+#: components/showcase-slider/component.php:321
+#: components/vertical-slider/component.php:210
+msgid "Bold"
+msgstr "Negrita"
+
+#: components/expand-cards/component.php:245
+#: components/expand-cards/component.php:253
+#: components/expand-cards/component.php:261
+#: components/full-width-slider/component.php:65
+#: components/hero-slideshow/component.php:63
+#: components/hover-mask/component.php:42
+#: components/hover-mask/component.php:323
+#: components/showcase-slider/component.php:88
+#: components/vertical-slider/component.php:54
+#: components/vertical-slider/component.php:64
+#: components/vertical-slider/component.php:191
+#: components/vertical-slider/component.php:199
+msgid "Colors"
+msgstr "Colores"
+
+#: components/expand-cards/component.php:254
+#: components/full-width-slider/component.php:126
+#: components/full-width-slider/component.php:310
+#: components/hover-mask/component.php:177
+#: components/hover-mask/component.php:187
+#: components/hover-mask/component.php:195
+#: components/showcase-slider/component.php:151
+#: components/showcase-slider/component.php:328
+msgid "Button"
+msgstr "Botón"
+
+#: components/expand-cards/component.php:262
+#: components/full-width-slider/component.php:311
+#: components/hover-mask/component.php:178
+#: components/hover-mask/component.php:181
+#: components/hover-mask/component.php:337
+#: components/showcase-slider/component.php:329
+msgid "Button text"
+msgstr "Texto del botón"
+
+#: components/expand-cards/component.php:270
+msgid "Animation speed"
+msgstr "Velocidad de la animación"
+
+#: components/expand-cards/component.php:282
+msgid "Image zoom"
+msgstr "Zoom de la imagen"
+
+#: components/expand-cards/component.php:289
+msgid ""
+"Closed cards show the photo zoomed in by this much; opening a card eases it "
+"back out."
+msgstr ""
+"Las tarjetas cerradas muestran la foto ampliada en esta medida; al abrir una"
+" tarjeta, vuelve suavemente a su tamaño."
+
+#: components/full-width-slider/component.php:15
+msgid "Surf report"
+msgstr "Parte de surf"
+
+#: components/full-width-slider/component.php:15
+msgid "Where the swell meets the palms."
+msgstr "Donde el oleaje se encuentra con las palmeras."
+
+#: components/full-width-slider/component.php:15
+msgid ""
+"A week of dawn sessions on the north shore, and long, lazy afternoons in "
+"between."
+msgstr ""
+"Una semana de sesiones al amanecer en la costa norte, y largas tardes "
+"tranquilas entre una y otra."
+
+#: components/full-width-slider/component.php:15
+msgid "Read the journey"
+msgstr "Leer el viaje"
+
+#: components/full-width-slider/component.php:16
+msgid "The pier at the end of the day."
+msgstr "El muelle al final del día."
+
+#: components/full-width-slider/component.php:16
+msgid ""
+"Twenty minutes of fire on the water, then the slow walk back along the "
+"boards."
+msgstr ""
+"Veinte minutos de fuego sobre el agua y luego el paseo lento de vuelta por "
+"las tablas."
+
+#: components/full-width-slider/component.php:16
+msgid "Plan your visit"
+msgstr "Planifica tu visita"
+
+#: components/full-width-slider/component.php:17
+msgid "A cove you can only reach on foot."
+msgstr "Una cala a la que solo se llega a pie."
+
+#: components/full-width-slider/component.php:17
+msgid ""
+"Follow the cliff path past the pines to clear water and a beach with no "
+"road."
+msgstr ""
+"Sigue el sendero del acantilado entre los pinos hasta un agua clara y una "
+"playa sin carretera."
+
+#: components/full-width-slider/component.php:17
+msgid "Discover more"
+msgstr "Descubre más"
+
+#: components/full-width-slider/component.php:18
+msgid "Night walk"
+msgstr "Paseo nocturno"
+
+#: components/full-width-slider/component.php:18
+msgid "Silver light on a quiet shore."
+msgstr "Luz plateada sobre una orilla tranquila."
+
+#: components/full-width-slider/component.php:18
+msgid "Our tips for a full-moon walk: low tide, bare feet and no flashlight."
+msgstr ""
+"Nuestros consejos para un paseo con luna llena: marea baja, pies descalzos y"
+" sin linterna."
+
+#: components/full-width-slider/component.php:18
+msgid "See the guide"
+msgstr "Ver la guía"
+
+#: components/full-width-slider/component.php:74
+msgid "Full Width Slider"
+msgstr "Slider a todo el ancho"
+
+#: components/full-width-slider/component.php:75
+msgid ""
+"Edge-to-edge content slider: every slide has its own photo, headline, text "
+"and button. Slide or fade transitions with parallax, arrows, bullets and "
+"swipe."
+msgstr ""
+"Slider de contenido a todo el ancho: cada diapositiva tiene su propia foto, "
+"titular, texto y botón. Transiciones de deslizamiento o fundido con "
+"parallax, flechas, viñetas y gesto de deslizar."
+
+#: components/full-width-slider/component.php:83
+#: components/full-width-slider/component.php:92
+#: components/full-width-slider/component.php:197
+#: components/full-width-slider/component.php:206
+#: components/full-width-slider/component.php:215
+#: components/full-width-slider/component.php:219
+#: components/full-width-slider/component.php:226
+#: components/full-width-slider/component.php:230
+#: components/full-width-slider/component.php:239
+#: components/full-width-slider/component.php:240
+#: components/hero-slideshow/component.php:81
+#: components/hero-slideshow/component.php:304
+#: components/hero-slideshow/component.php:316
+#: components/hero-slideshow/component.php:329
+#: components/hero-slideshow/component.php:339
+#: components/hero-slideshow/component.php:352
+#: components/hero-slideshow/component.php:360
+#: components/showcase-slider/component.php:105
+#: components/showcase-slider/component.php:114
+#: components/showcase-slider/component.php:233
+#: components/showcase-slider/component.php:243
+#: components/showcase-slider/component.php:255
+#: components/showcase-slider/component.php:262
+#: components/showcase-slider/component.php:266
+#: components/showcase-slider/component.php:275
+#: components/showcase-slider/component.php:276
+#: components/hero-slideshow/assets/hero-slideshow.js:264
+msgid "Slideshow"
+msgstr "Presentación"
+
+#: components/full-width-slider/component.php:86
+#: components/showcase-slider/component.php:108
+msgid ""
+"One photo per slide with its own text. Drag to reorder. Leave a field empty "
+"to hide it."
+msgstr ""
+"Una foto por diapositiva con su propio texto. Arrastra para reordenar. Deja "
+"un campo vacío para ocultarlo."
+
+#: components/full-width-slider/component.php:90
+msgid ""
+"How visitors move between slides. Drag / swipe and the keyboard arrows "
+"always work."
+msgstr ""
+"Cómo pasan los visitantes de una diapositiva a otra. Arrastrar / deslizar y "
+"las flechas del teclado siempre funcionan."
+
+#: components/full-width-slider/component.php:93
+msgid "Transition and autoplay."
+msgstr "Transición y reproducción automática."
+
+#: components/full-width-slider/component.php:99
+#: components/full-width-slider/component.php:259
+#: components/full-width-slider/component.php:266
+#: components/full-width-slider/component.php:267
+#: components/full-width-slider/component.php:271
+#: components/full-width-slider/component.php:280
+#: components/full-width-slider/component.php:290
+#: components/full-width-slider/component.php:299
+#: components/hero-slideshow/component.php:97
+#: components/hero-slideshow/component.php:244
+#: components/hero-slideshow/component.php:245
+#: components/hero-slideshow/component.php:249
+#: components/showcase-slider/component.php:124
+#: components/showcase-slider/component.php:306
+#: components/showcase-slider/component.php:313
+#: components/showcase-slider/component.php:314
+#: components/showcase-slider/component.php:318
+msgid "Typography"
+msgstr "Tipografía"
+
+#: components/full-width-slider/component.php:114
+#: components/hero-slideshow/component.php:148
+#: components/hover-mask/component.php:140
+msgid "Eyebrow"
+msgstr "Antetítulo"
+
+#: components/full-width-slider/component.php:130
+msgid "Button link"
+msgstr "Enlace del botón"
+
+#: components/full-width-slider/component.php:141
+msgid ""
+"Eyebrow: a short label above the headline. Focus: the part of the photo kept"
+" in view when it is cropped."
+msgstr ""
+"Antetítulo: una etiqueta corta sobre el titular. Encuadre: la parte de la "
+"foto que se mantiene a la vista cuando se recorta."
+
+#: components/full-width-slider/component.php:167
+#: components/hero-slideshow/component.php:180
+#: components/showcase-slider/component.php:192
+msgid "Text alignment"
+msgstr "Alineación del texto"
+
+#: components/full-width-slider/component.php:176
+#: components/hero-slideshow/component.php:189
+#: components/showcase-slider/component.php:201
+msgid "Text position"
+msgstr "Posición del texto"
+
+#: components/full-width-slider/component.php:178
+#: components/hero-slideshow/component.php:191
+#: components/showcase-slider/component.php:203
+msgid "Middle"
+msgstr "En medio"
+
+#: components/full-width-slider/component.php:181
+msgid "Previous / next buttons on the sides."
+msgstr "Botones de anterior / siguiente a los lados."
+
+#: components/full-width-slider/component.php:182
+#: components/showcase-slider/component.php:217
+msgid "Bullets"
+msgstr "Viñetas"
+
+#: components/full-width-slider/component.php:187
+#: components/showcase-slider/component.php:222
+msgid "Bullet style"
+msgstr "Estilo de las viñetas"
+
+#: components/full-width-slider/component.php:189
+#: components/showcase-slider/component.php:224
+msgid "Lines"
+msgstr "Líneas"
+
+#: components/full-width-slider/component.php:189
+#: components/showcase-slider/component.php:224
+msgid "Dots"
+msgstr "Puntos"
+
+#: components/full-width-slider/component.php:189
+#: components/showcase-slider/component.php:224
+msgid "Numbers"
+msgstr "Números"
+
+#: components/full-width-slider/component.php:191
+#: components/showcase-slider/component.php:226
+msgid "Lines: the current one fills until the next slide while autoplay runs."
+msgstr ""
+"Líneas: la actual se llena hasta la siguiente diapositiva mientras la "
+"reproducción automática está activa."
+
+#: components/full-width-slider/component.php:193
+#: components/showcase-slider/component.php:229
+msgid "Drag / swipe"
+msgstr "Arrastrar / deslizar"
+
+#: components/full-width-slider/component.php:198
+msgid "Transition"
+msgstr "Transición"
+
+#: components/full-width-slider/component.php:200
+msgid "Slide"
+msgstr "Deslizar"
+
+#: components/full-width-slider/component.php:200
+#: components/hover-mask/component.php:266
+msgid "Vertical"
+msgstr "Vertical"
+
+#: components/full-width-slider/component.php:200
+#: components/full-width-slider/component.php:222
+#: components/hero-slideshow/component.php:332
+#: components/showcase-slider/component.php:258
+msgid "Fade"
+msgstr "Fundido"
+
+#: components/full-width-slider/component.php:215
+msgid "Parallax photo"
+msgstr "Foto con parallax"
+
+#: components/full-width-slider/component.php:215
+msgid ""
+"The photo moves slower than the slide, for a sense of depth. Slide and "
+"Vertical only."
+msgstr ""
+"La foto se mueve más despacio que la diapositiva, para dar sensación de "
+"profundidad. Solo con Deslizar y Vertical."
+
+#: components/full-width-slider/component.php:220
+#: components/showcase-slider/component.php:256
+msgid "Text entrance"
+msgstr "Entrada del texto"
+
+#: components/full-width-slider/component.php:222
+#: components/showcase-slider/component.php:258
+msgid "Rise"
+msgstr "Subir"
+
+#: components/full-width-slider/component.php:222
+#: components/hero-slideshow/component.php:277
+#: components/showcase-slider/component.php:258
+msgid "None"
+msgstr "Ninguna"
+
+#: components/full-width-slider/component.php:224
+msgid "How the text of each slide appears, one line after another."
+msgstr "Cómo aparece el texto de cada diapositiva, una línea tras otra."
+
+#: components/full-width-slider/component.php:231
+#: components/showcase-slider/component.php:267
+msgid "Time per slide"
+msgstr "Tiempo por diapositiva"
+
+#: components/full-width-slider/component.php:239
+#: components/hero-slideshow/component.php:353
+#: components/logo-carousel/component.php:255
+#: components/showcase-slider/component.php:275
+msgid "Pause on hover"
+msgstr "Pausar al pasar el cursor"
+
+#: components/full-width-slider/component.php:240
+msgid "After the last slide comes the first one again."
+msgstr "Después de la última diapositiva vuelve la primera."
+
+#: components/full-width-slider/component.php:242
+#: components/hero-slideshow/component.php:230
+msgid "Padding"
+msgstr "Relleno"
+
+#: components/full-width-slider/component.php:242
+msgid "Space between the edges and the text. The arrows sit inside it."
+msgstr "Espacio entre los bordes y el texto. Las flechas quedan dentro de él."
+
+#: components/full-width-slider/component.php:243
+#: components/hero-slideshow/component.php:231
+msgid "Text width"
+msgstr "Ancho del texto"
+
+#: components/full-width-slider/component.php:243
+#: components/hero-slideshow/component.php:231
+msgid "Maximum width of the text block."
+msgstr "Ancho máximo del bloque de texto."
+
+#: components/full-width-slider/component.php:260
+msgid "Headline font"
+msgstr "Fuente del titular"
+
+#: components/full-width-slider/component.php:262
+#: components/showcase-slider/component.php:309
+msgid "Serif"
+msgstr "Serif"
+
+#: components/full-width-slider/component.php:262
+#: components/showcase-slider/component.php:309
+msgid "Sans"
+msgstr "Sans"
+
+#: components/full-width-slider/component.php:262
+#: components/showcase-slider/component.php:309
+msgid "Theme"
+msgstr "Tema"
+
+#: components/full-width-slider/component.php:264
+#: components/showcase-slider/component.php:311
+msgid "Theme uses the font of your site."
+msgstr "Tema usa la fuente de tu sitio."
+
+#: components/full-width-slider/component.php:267
+#: components/hero-slideshow/component.php:245
+#: components/showcase-slider/component.php:314
+msgid "Text size"
+msgstr "Tamaño del texto"
+
+#: components/full-width-slider/component.php:274
+msgid "Semibold"
+msgstr "Seminegrita"
+
+#: components/full-width-slider/component.php:281
+msgid "Eyebrow style"
+msgstr "Estilo del antetítulo"
+
+#: components/full-width-slider/component.php:283
+msgid "Line"
+msgstr "Línea"
+
+#: components/full-width-slider/component.php:283
+msgid "Pill"
+msgstr "Píldora"
+
+#: components/full-width-slider/component.php:283
+msgid "Plain"
+msgstr "Simple"
+
+#: components/full-width-slider/component.php:285
+msgid ""
+"Line: a short rule before the label. Pill: the label in an outlined capsule."
+msgstr ""
+"Línea: una raya corta antes de la etiqueta. Píldora: la etiqueta dentro de "
+"una cápsula con borde."
+
+#: components/full-width-slider/component.php:291
+msgid "Button style"
+msgstr "Estilo del botón"
+
+#: components/full-width-slider/component.php:293
+msgid "Solid"
+msgstr "Sólido"
+
+#: components/full-width-slider/component.php:293
+msgid "Outline"
+msgstr "Contorno"
+
+#: components/full-width-slider/component.php:293
+msgid "Text + arrow"
+msgstr "Texto + flecha"
+
+#: components/full-width-slider/component.php:300
+msgid "Button radius"
+msgstr "Radio del botón"
+
+#: components/full-width-slider/component.php:309
+msgid "Accent"
+msgstr "Acento"
+
+#: components/full-width-slider/component.php:312
+#: components/showcase-slider/component.php:330
+msgid "Arrows and bullets"
+msgstr "Flechas y viñetas"
+
+#: components/full-width-slider/component.php:316
+#: components/full-width-slider/component.php:329
+#: components/full-width-slider/component.php:342
+#: components/hero-slideshow/component.php:261
+#: components/hero-slideshow/component.php:274
+#: components/hero-slideshow/component.php:284
+#: components/hero-slideshow/component.php:296
+#: components/hover-mask/component.php:324
+msgid "Overlay"
+msgstr "Capa superpuesta"
+
+#: components/full-width-slider/component.php:317
+#: components/hero-slideshow/component.php:262
+msgid "Darken"
+msgstr "Oscurecer"
+
+#: components/full-width-slider/component.php:324
+msgid "Even layer of the overlay color over every photo."
+msgstr "Capa uniforme del color superpuesto sobre cada foto."
+
+#: components/full-width-slider/component.php:330
+#: components/hero-slideshow/component.php:275
+msgid "Gradient"
+msgstr "Degradado"
+
+#: components/full-width-slider/component.php:337
+msgid ""
+"Shade on the side of the text, for legibility. Follows the text alignment."
+msgstr ""
+"Sombreado del lado del texto, para que se lea bien. Sigue la alineación del "
+"texto."
+
+#: components/full-width-slider/component.php:343
+#: components/hero-slideshow/component.php:297
+#: components/hover-mask/component.php:333
+msgid "Overlay color"
+msgstr "Color superpuesto"
+
+#: components/gallery-grid/component.php:12
+#: components/thumb-gallery/component.php:18
+msgid "Pier at sunset"
+msgstr "Muelle al atardecer"
+
+#: components/gallery-grid/component.php:13
+#: components/hero-slideshow/component.php:16
+#: components/thumb-gallery/component.php:15
+msgid "Palm sunset"
+msgstr "Atardecer entre palmeras"
+
+#: components/gallery-grid/component.php:14
+#: components/thumb-gallery/component.php:21
+msgid "Sea stacks"
+msgstr "Farallones"
+
+#: components/gallery-grid/component.php:14
+#: components/gallery-grid/component.php:17
+#: components/gallery-grid/component.php:20
+msgid "Coast"
+msgstr "Costa"
+
+#: components/gallery-grid/component.php:15
+#: components/gallery-grid/component.php:16
+#: components/gallery-grid/component.php:18
+msgid "Beaches"
+msgstr "Playas"
+
+#: components/gallery-grid/component.php:16
+#: components/hero-slideshow/component.php:15
+#: components/thumb-gallery/component.php:19
+msgid "Bay from above"
+msgstr "Bahía desde el aire"
+
+#: components/gallery-grid/component.php:17
+#: components/hero-slideshow/component.php:18
+#: components/thumb-gallery/component.php:16
+msgid "Green cliffs"
+msgstr "Acantilados verdes"
+
+#: components/gallery-grid/component.php:19
+#: components/hero-slideshow/component.php:17
+#: components/thumb-gallery/component.php:22
+msgid "Violet dusk"
+msgstr "Anochecer violeta"
+
+#: components/gallery-grid/component.php:20
+#: components/thumb-gallery/component.php:20
+msgid "Hidden cove"
+msgstr "Cala escondida"
+
+#: components/gallery-grid/component.php:21
+#: components/hero-slideshow/component.php:19
+#: components/thumb-gallery/component.php:24
+msgid "Moonlit shore"
+msgstr "Orilla a la luz de la luna"
+
+#: components/gallery-grid/component.php:26
+msgid "Gallery Grid"
+msgstr "Galería en cuadrícula"
+
+#: components/gallery-grid/component.php:27
+msgid ""
+"Bento gallery that reshapes itself, rotates its photos, filters by category "
+"and opens each photo in a full-screen viewer."
+msgstr ""
+"Galería bento que se reorganiza sola, rota sus fotos, filtra por categoría y"
+" abre cada foto en un visor a pantalla completa."
+
+#: components/gallery-grid/component.php:36
+#: components/thumb-gallery/component.php:39
+msgid "Display order. Drag to reorder."
+msgstr "Orden de visualización. Arrastra para reordenar."
+
+#: components/gallery-grid/component.php:51
+msgid "Each photo's category builds the filter bar."
+msgstr "La categoría de cada foto forma la barra de filtros."
+
+#: components/gallery-grid/component.php:67
+#: components/thumb-gallery/component.php:56 core/assets/blocks.js:197
+msgid "Add images"
+msgstr "Añadir imágenes"
+
+#: components/gallery-grid/component.php:72
+#: components/gallery-grid/component.php:80
+#: components/gallery-grid/component.php:89
+msgid "Filters"
+msgstr "Filtros"
+
+#: components/gallery-grid/component.php:73
+msgid "Filter bar"
+msgstr "Barra de filtros"
+
+#: components/gallery-grid/component.php:81
+msgid "\"All\" label"
+msgstr "Etiqueta de \"Todas\""
+
+#: components/gallery-grid/component.php:83
+#: components/gallery-grid/assets/gallery-grid.js:309
+msgid "All"
+msgstr "Todas"
+
+#: components/gallery-grid/component.php:90
+msgid "Show counts"
+msgstr "Mostrar cantidades"
+
+#: components/gallery-grid/component.php:98
+#: components/gallery-grid/component.php:106
+msgid "Viewer"
+msgstr "Visor"
+
+#: components/gallery-grid/component.php:99
+msgid "Open in a viewer on click"
+msgstr "Abrir en un visor al hacer clic"
+
+#: components/gallery-grid/component.php:116
+msgid "Rows"
+msgstr "Filas"
+
+#: components/gallery-grid/component.php:133
+msgid "Max per row"
+msgstr "Máximo por fila"
+
+#: components/gallery-grid/component.php:150
+msgid "Row height"
+msgstr "Altura de las filas"
+
+#: components/gallery-grid/component.php:196
+msgid "Filter bar theme"
+msgstr "Tema de la barra de filtros"
+
+#: components/gallery-grid/component.php:206
+msgid "True shape"
+msgstr "Forma real"
+
+#: components/gallery-grid/component.php:209
+msgid "The photo under the cursor takes its real proportions."
+msgstr "La foto bajo el cursor toma sus proporciones reales."
+
+#: components/gallery-grid/component.php:215
+msgid "Other photos"
+msgstr "Otras fotos"
+
+#: components/gallery-grid/component.php:217
+msgid "Normal"
+msgstr "Normal"
+
+#: components/gallery-grid/component.php:217
+#: components/showcase-slider/component.php:300
+msgid "Dim"
+msgstr "Atenuar"
+
+#: components/gallery-grid/component.php:217
+msgid "Greyscale"
+msgstr "Escala de grises"
+
+#: components/gallery-grid/component.php:232
+msgid "Show open icon"
+msgstr "Mostrar icono de abrir"
+
+#: components/gallery-grid/component.php:240
+msgid "Auto shuffle"
+msgstr "Reorganizar automáticamente"
+
+#: components/gallery-grid/component.php:243
+msgid ""
+"Rearranges the grid and rotates the photos that do not fit. Pauses while the"
+" cursor is over it."
+msgstr ""
+"Reorganiza la cuadrícula y rota las fotos que no caben. Se pausa mientras el"
+" cursor está encima."
+
+#: components/gallery-grid/component.php:262
+msgid "Photos per change"
+msgstr "Fotos por cambio"
+
+#: components/hero-slideshow/component.php:72
+msgid "Hero Slideshow"
+msgstr "Presentación de cabecera"
+
+#: components/hero-slideshow/component.php:73
+msgid ""
+"Hero banner with a self-playing background: slow Ken Burns motion, soft "
+"crossfades and a corner indicator that names the current photo and fills a "
+"ring until the next."
+msgstr ""
+"Cabecera con un fondo que avanza solo: movimiento Ken Burns lento, fundidos "
+"suaves y un indicador en la esquina que nombra la foto actual y llena un "
+"anillo hasta la siguiente."
+
+#: components/hero-slideshow/component.php:81
+#: components/hero-slideshow/component.php:90
+#: components/hero-slideshow/component.php:197
+#: components/hero-slideshow/component.php:205
+#: components/hero-slideshow/component.php:214
+#: components/hero-slideshow/component.php:223
+msgid "Corner indicator"
+msgstr "Indicador de la esquina"
+
+#: components/hero-slideshow/component.php:84
+msgid "Background photos, in order. Drag to reorder."
+msgstr "Fotos de fondo, en orden. Arrastra para reordenar."
+
+#: components/hero-slideshow/component.php:88
+msgid ""
+"Stays on screen while the photos change. Leave a field empty to hide it."
+msgstr ""
+"Permanece en pantalla mientras cambian las fotos. Deja un campo vacío para "
+"ocultarlo."
+
+#: components/hero-slideshow/component.php:91
+msgid ""
+"Bottom-right: the name of the photo on screen, its number and the time to "
+"the next."
+msgstr ""
+"Abajo a la derecha: el nombre de la foto en pantalla, su número y el tiempo "
+"hasta la siguiente."
+
+#: components/hero-slideshow/component.php:112
+#: components/hero-slideshow/component.php:198
+msgid "Caption"
+msgstr "Leyenda"
+
+#: components/hero-slideshow/component.php:123
+msgid "Ken Burns"
+msgstr "Ken Burns"
+
+#: components/hero-slideshow/component.php:125
+#: components/thumb-gallery/component.php:62
+msgid "Auto"
+msgstr "Automático"
+
+#: components/hero-slideshow/component.php:125
+msgid "Zoom in"
+msgstr "Acercar"
+
+#: components/hero-slideshow/component.php:125
+msgid "Zoom out"
+msgstr "Alejar"
+
+#: components/hero-slideshow/component.php:125
+msgid "Drift left"
+msgstr "Desplazar a la izquierda"
+
+#: components/hero-slideshow/component.php:125
+msgid "Drift right"
+msgstr "Desplazar a la derecha"
+
+#: components/hero-slideshow/component.php:125
+msgid "Still"
+msgstr "Quieta"
+
+#: components/hero-slideshow/component.php:129
+msgid ""
+"Caption: the name shown in the corner while the photo is on screen. Focus: "
+"the part of the photo kept in view. Ken Burns: Auto varies the motion from "
+"one photo to the next."
+msgstr ""
+"Leyenda: el nombre que se muestra en la esquina mientras la foto está en "
+"pantalla. Encuadre: la parte de la foto que se mantiene a la vista. Ken "
+"Burns: Automático varía el movimiento de una foto a otra."
+
+#: components/hero-slideshow/component.php:146
+msgid "Add photos"
+msgstr "Añadir fotos"
+
+#: components/hero-slideshow/component.php:148
+msgid "Studio portfolio"
+msgstr "Portafolio del estudio"
+
+#: components/hero-slideshow/component.php:149
+msgid "Moments worth slowing down for."
+msgstr "Momentos que merecen ir más despacio."
+
+#: components/hero-slideshow/component.php:156
+msgid ""
+"Photography and film for brands that care about light, texture and the quiet"
+" details that make an image stay with you."
+msgstr ""
+"Fotografía y cine para marcas que cuidan la luz, la textura y los detalles "
+"discretos que hacen que una imagen se quede contigo."
+
+#: components/hero-slideshow/component.php:158
+#: components/hero-slideshow/component.php:256
+msgid "Button 1"
+msgstr "Botón 1"
+
+#: components/hero-slideshow/component.php:158
+msgid "View projects"
+msgstr "Ver proyectos"
+
+#: components/hero-slideshow/component.php:163
+msgid "Button 1 link"
+msgstr "Enlace del botón 1"
+
+#: components/hero-slideshow/component.php:167
+msgid "Button 2"
+msgstr "Botón 2"
+
+#: components/hero-slideshow/component.php:167
+msgid "About the studio"
+msgstr "Sobre el estudio"
+
+#: components/hero-slideshow/component.php:172
+msgid "Button 2 link"
+msgstr "Enlace del botón 2"
+
+#: components/hero-slideshow/component.php:209
+msgid "\"1 / 5\"."
+msgstr ""
+
+#: components/hero-slideshow/component.php:215
+msgid "Progress ring"
+msgstr "Anillo de progreso"
+
+#: components/hero-slideshow/component.php:218
+msgid "Fills until the next photo. Click it to pause or resume."
+msgstr ""
+"Se llena hasta la siguiente foto. Haz clic en él para pausar o reanudar."
+
+#: components/hero-slideshow/component.php:227
+msgid "Previous / next buttons next to the indicator."
+msgstr "Botones de anterior / siguiente junto al indicador."
+
+#: components/hero-slideshow/component.php:257
+msgid "Button 1 text"
+msgstr "Texto del botón 1"
+
+#: components/hero-slideshow/component.php:269
+msgid "Even layer of the overlay color over the photos."
+msgstr "Capa uniforme del color superpuesto sobre las fotos."
+
+#: components/hero-slideshow/component.php:277
+msgid "Both"
+msgstr "Ambos"
+
+#: components/hero-slideshow/component.php:279
+msgid "Shade behind the text for legibility."
+msgstr "Sombreado detrás del texto para que se lea bien."
+
+#: components/hero-slideshow/component.php:285
+msgid "Gradient strength"
+msgstr "Intensidad del degradado"
+
+#: components/hero-slideshow/component.php:305
+msgid "Time per photo"
+msgstr "Tiempo por foto"
+
+#: components/hero-slideshow/component.php:317
+msgid "Crossfade"
+msgstr "Fundido cruzado"
+
+#: components/hero-slideshow/component.php:324
+msgid "Length of the dissolve between photos. Longer is softer."
+msgstr "Duración de la transición entre fotos. Cuanto más larga, más suave."
+
+#: components/hero-slideshow/component.php:330
+msgid "Dissolve"
+msgstr "Disolver"
+
+#: components/hero-slideshow/component.php:332
+msgid "Soft blur"
+msgstr "Desenfoque suave"
+
+#: components/hero-slideshow/component.php:334
+msgid "Soft blur: the incoming photo comes into focus while it fades in."
+msgstr "Desenfoque suave: la foto entrante se enfoca mientras aparece."
+
+#: components/hero-slideshow/component.php:340
+msgid "Ken Burns strength"
+msgstr "Intensidad del Ken Burns"
+
+#: components/hero-slideshow/component.php:347
+msgid ""
+"How much each photo zooms or drifts while on screen. 0 keeps them still."
+msgstr ""
+"Cuánto se acerca o desplaza cada foto mientras está en pantalla. 0 las deja "
+"quietas."
+
+#: components/hero-slideshow/component.php:361
+msgid "Text intro"
+msgstr "Entrada del texto"
+
+#: components/hero-slideshow/component.php:364
+msgid "The text rises in gently when the hero first appears."
+msgstr "El texto sube suavemente cuando aparece la cabecera."
+
+#: components/hover-mask/component.php:16
+#: core/class-teora-elementor-widget.php:255
+msgid "Image"
+msgstr "Imagen"
+
+#: components/hover-mask/component.php:16
+msgid "Video"
+msgstr "Vídeo"
+
+#: components/hover-mask/component.php:22
+#: components/hover-mask/component.php:67
+msgid "Focal point"
+msgstr "Punto focal"
+
+#: components/hover-mask/component.php:52
+msgid "Hover Mask"
+msgstr "Máscara con cursor"
+
+#: components/hover-mask/component.php:53
+msgid ""
+"Reveals an image or video through a soft mask that follows the cursor. "
+"Adjustable mask size and optional rotation."
+msgstr ""
+"Revela una imagen o un vídeo a través de una máscara suave que sigue al "
+"cursor. Tamaño de máscara ajustable y rotación opcional."
+
+#: components/hover-mask/component.php:68
+msgid ""
+"Part of the image or video that stays visible when it is cropped (both "
+"layers)."
+msgstr ""
+"Parte de la imagen o el vídeo que sigue visible cuando se recorta (en las "
+"dos capas)."
+
+#: components/hover-mask/component.php:71
+#: components/hover-mask/component.php:410
+msgid "Full reveal"
+msgstr "Revelado completo"
+
+#: components/hover-mask/component.php:72
+msgid "Elements of the page that reveal the whole image while hovered."
+msgstr ""
+"Elementos de la página que revelan la imagen completa al pasar el cursor."
+
+#: components/hover-mask/component.php:81
+#: components/hover-mask/component.php:90
+#: components/hover-mask/component.php:100
+#: components/hover-mask/component.php:110
+#: components/hover-mask/component.php:119
+#: components/hover-mask/component.php:129
+msgid "Media"
+msgstr "Medios"
+
+#: components/hover-mask/component.php:82
+#: components/logo-carousel/component.php:203
+#: components/showcase-slider/component.php:325
+#: components/vertical-slider/component.php:82
+#: components/vertical-slider/component.php:192
+msgid "Background"
+msgstr "Fondo"
+
+#: components/hover-mask/component.php:91
+msgid "Background image"
+msgstr "Imagen de fondo"
+
+#: components/hover-mask/component.php:101
+msgid "Background video"
+msgstr "Vídeo de fondo"
+
+#: components/hover-mask/component.php:111
+msgid "Revealed layer"
+msgstr "Capa revelada"
+
+#: components/hover-mask/component.php:120
+msgid "Revealed image"
+msgstr "Imagen revelada"
+
+#: components/hover-mask/component.php:130
+msgid "Revealed video"
+msgstr "Vídeo revelado"
+
+#: components/hover-mask/component.php:143
+msgid "Small text above the title"
+msgstr "Texto pequeño sobre el título"
+
+#: components/hover-mask/component.php:154
+msgid "Accepts <span class=\"...\">, <br>, <strong> and <em>."
+msgstr "Acepta <span class=\"...\">, <br>, <strong> y <em>."
+
+#: components/hover-mask/component.php:160
+msgid "Title tag"
+msgstr "Etiqueta del título"
+
+#: components/hover-mask/component.php:162
+msgid "H1"
+msgstr ""
+
+#: components/hover-mask/component.php:162
+msgid "H2"
+msgstr ""
+
+#: components/hover-mask/component.php:162
+msgid "div"
+msgstr ""
+
+#: components/hover-mask/component.php:182
+msgid "The button only shows when it has both text and a URL."
+msgstr "El botón solo se muestra cuando tiene texto y URL."
+
+#: components/hover-mask/component.php:188
+msgid "Button URL"
+msgstr "URL del botón"
+
+#: components/hover-mask/component.php:196
+msgid "Button class"
+msgstr "Clase del botón"
+
+#: components/hover-mask/component.php:199
+msgid "Optional"
+msgstr "Opcional"
+
+#: components/hover-mask/component.php:200
+msgid ""
+"With a class, the button takes the theme styles instead of the TeoraSlider "
+"ones."
+msgstr ""
+"Con una clase, el botón toma los estilos del tema en lugar de los de "
+"TeoraSlider."
+
+#: components/hover-mask/component.php:208
+msgid "Height mode"
+msgstr "Modo de altura"
+
+#: components/hover-mask/component.php:210
+msgid "Fixed"
+msgstr "Fija"
+
+#: components/hover-mask/component.php:210
+msgid "Fit content"
+msgstr "Ajustar al contenido"
+
+#: components/hover-mask/component.php:212
+msgid ""
+"Fit content: the height is a minimum and the banner grows with the text."
+msgstr ""
+"Ajustar al contenido: la altura es un mínimo y el banner crece con el texto."
+
+#: components/hover-mask/component.php:235
+msgid "Mask size"
+msgstr "Tamaño de la máscara"
+
+#: components/hover-mask/component.php:265
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: components/hover-mask/component.php:270
+#: components/hover-mask/component.php:279
+#: components/hover-mask/component.php:288
+#: components/hover-mask/component.php:306
+msgid "Text layout"
+msgstr "Disposición del texto"
+
+#: components/hover-mask/component.php:271
+msgid "Align"
+msgstr "Alineación"
+
+#: components/hover-mask/component.php:280
+msgid "Vertical align"
+msgstr "Alineación vertical"
+
+#: components/hover-mask/component.php:289
+msgid "Max width"
+msgstr "Ancho máximo"
+
+#: components/hover-mask/component.php:301
+msgid "0 = full width."
+msgstr "0 = ancho completo."
+
+#: components/hover-mask/component.php:331
+msgid ""
+"Darkens the background so the text is readable. Only applied when there is "
+"text."
+msgstr ""
+"Oscurece el fondo para que el texto se lea. Solo se aplica cuando hay texto."
+
+#: components/hover-mask/component.php:334
+#: components/vertical-slider/component.php:87
+msgid "Text color"
+msgstr "Color del texto"
+
+#: components/hover-mask/component.php:335
+msgid "Eyebrow color"
+msgstr "Color del antetítulo"
+
+#: components/hover-mask/component.php:335
+msgid "Shown at 0.8 opacity."
+msgstr "Se muestra con opacidad 0,8."
+
+#: components/hover-mask/component.php:336
+msgid "Button background"
+msgstr "Fondo del botón"
+
+#: components/hover-mask/component.php:341
+#: components/hover-mask/component.php:353
+msgid "Mask"
+msgstr "Máscara"
+
+#: components/hover-mask/component.php:342
+msgid "Dim background"
+msgstr "Atenuar el fondo"
+
+#: components/hover-mask/component.php:354
+msgid "Fill color"
+msgstr "Color de relleno"
+
+#: components/hover-mask/component.php:364
+msgid "Follow delay"
+msgstr "Retardo de seguimiento"
+
+#: components/hover-mask/component.php:383
+msgid "Seconds per full turn. 0 = no rotation."
+msgstr "Segundos por vuelta completa. 0 = sin rotación."
+
+#: components/hover-mask/component.php:388
+#: components/hover-mask/component.php:397 core/class-teora-components.php:60
+#: core/assets/admin.js:52 core/assets/blocks.js:18
+msgid "Mobile"
+msgstr "Móvil"
+
+#: components/hover-mask/component.php:389
+msgid "Loop on mobile"
+msgstr "Bucle en móvil"
+
+#: components/hover-mask/component.php:392
+msgid "Without a cursor, the mask sweeps the image on its own."
+msgstr "Sin cursor, la máscara recorre la imagen sola."
+
+#: components/hover-mask/component.php:398
+msgid "Loop duration"
+msgstr "Duración del bucle"
+
+#: components/hover-mask/component.php:411
+msgid "Full reveal on hover"
+msgstr "Revelado completo al pasar el cursor"
+
+#: components/hover-mask/component.php:414
+msgid ""
+"CSS selector: hovering those elements reveals the whole image. E.g. add the "
+"class teora-full to a button."
+msgstr ""
+"Selector CSS: al pasar el cursor por esos elementos se revela la imagen "
+"completa. P. ej., añade la clase teora-full a un botón."
+
+#: components/logo-carousel/component.php:28
+msgid "Logo Carousel"
+msgstr "Carrusel de logos"
+
+#: components/logo-carousel/component.php:29
+msgid ""
+"Endless row of logos with faded edges. It changes direction as the page "
+"scrolls up or down, speeds up while scrolling and pauses on hover. Logos in "
+"color or greyscale."
+msgstr ""
+"Fila infinita de logos con bordes difuminados. Cambia de dirección cuando la"
+" página se desplaza hacia arriba o hacia abajo, se acelera al desplazarse y "
+"se pausa al pasar el cursor. Logos en color o en escala de grises."
+
+#: components/logo-carousel/component.php:37
+#: components/logo-carousel/component.php:53
+#: components/logo-carousel/component.php:54
+#: components/logo-carousel/assets/logo-carousel.js:68
+msgid "Logos"
+msgstr "Logos"
+
+#: components/logo-carousel/component.php:38
+msgid "Order in the carousel. Drag to reorder."
+msgstr "Orden en el carrusel. Arrastra para reordenar."
+
+#: components/logo-carousel/component.php:45
+#: components/logo-carousel/component.php:262
+#: components/logo-carousel/component.php:271
+#: components/logo-carousel/component.php:279
+msgid "Scroll reaction"
+msgstr "Reacción al desplazamiento"
+
+#: components/logo-carousel/component.php:57
+msgid "Add logos"
+msgstr "Añadir logos"
+
+#: components/logo-carousel/component.php:61
+#: core/class-teora-list-table.php:33
+msgid "Name"
+msgstr "Nombre"
+
+#: components/logo-carousel/component.php:72
+msgid "60%"
+msgstr ""
+
+#: components/logo-carousel/component.php:72
+msgid "75%"
+msgstr ""
+
+#: components/logo-carousel/component.php:72
+msgid "90%"
+msgstr ""
+
+#: components/logo-carousel/component.php:72
+msgid "100%"
+msgstr ""
+
+#: components/logo-carousel/component.php:72
+msgid "115%"
+msgstr ""
+
+#: components/logo-carousel/component.php:72
+msgid "130%"
+msgstr ""
+
+#: components/logo-carousel/component.php:72
+msgid "150%"
+msgstr ""
+
+#: components/logo-carousel/component.php:76
+msgid ""
+"PNG or SVG with a transparent background. Use \"Size\" to even out a logo "
+"that looks bigger or smaller than the rest."
+msgstr ""
+"PNG o SVG con fondo transparente. Usa \"Tamaño\" para igualar un logo que se"
+" ve más grande o más pequeño que el resto."
+
+#: components/logo-carousel/component.php:96
+msgid "Logo height"
+msgstr "Altura de los logos"
+
+#: components/logo-carousel/component.php:113
+msgid "Space between logos"
+msgstr "Espacio entre logos"
+
+#: components/logo-carousel/component.php:130
+#: components/showcase-slider/component.php:297
+msgid "Vertical padding"
+msgstr "Relleno vertical"
+
+#: components/logo-carousel/component.php:147
+msgid "Greyscale logos"
+msgstr "Logos en escala de grises"
+
+#: components/logo-carousel/component.php:155
+msgid "Grey opacity"
+msgstr "Opacidad del gris"
+
+#: components/logo-carousel/component.php:168
+msgid "Color on hover"
+msgstr "Color al pasar el cursor"
+
+#: components/logo-carousel/component.php:177
+msgid "Fade the edges"
+msgstr "Difuminar los bordes"
+
+#: components/logo-carousel/component.php:185
+msgid "Fade width"
+msgstr "Ancho del difuminado"
+
+#: components/logo-carousel/component.php:205
+msgid "Transparent"
+msgstr "Transparente"
+
+#: components/logo-carousel/component.php:205
+msgid "Color"
+msgstr "Color"
+
+#: components/logo-carousel/component.php:212
+msgid "Background color"
+msgstr "Color de fondo"
+
+#: components/logo-carousel/component.php:234
+msgid "Direction"
+msgstr "Dirección"
+
+#: components/logo-carousel/component.php:236
+msgid "← Left"
+msgstr "← Izquierda"
+
+#: components/logo-carousel/component.php:236
+msgid "Right →"
+msgstr "Derecha →"
+
+#: components/logo-carousel/component.php:243
+msgid "Speed"
+msgstr "Velocidad"
+
+#: components/logo-carousel/component.php:263
+msgid "Reverse on scroll up"
+msgstr "Invertir al subir"
+
+#: components/logo-carousel/component.php:266
+msgid "Scrolling up turns the row around; scrolling down turns it back."
+msgstr ""
+"Al desplazarse hacia arriba la fila da la vuelta; al bajar, vuelve a su "
+"sentido."
+
+#: components/logo-carousel/component.php:272
+msgid "Speed up on scroll"
+msgstr "Acelerar al desplazarse"
+
+#: components/logo-carousel/component.php:280
+msgid "Speed-up strength"
+msgstr "Intensidad de la aceleración"
+
+#: components/showcase-slider/component.php:15
+msgid "Stop 1"
+msgstr "Parada 1"
+
+#: components/showcase-slider/component.php:15
+msgid "Morning shells on white sand"
+msgstr "Conchas de la mañana en la arena blanca"
+
+#: components/showcase-slider/component.php:15
+msgid ""
+"We started early, before the first swimmers, with the beach to ourselves."
+msgstr ""
+"Empezamos temprano, antes de los primeros bañistas, con la playa para "
+"nosotros."
+
+#: components/showcase-slider/component.php:16
+msgid "Stop 2"
+msgstr "Parada 2"
+
+#: components/showcase-slider/component.php:16
+msgid "Sea stacks in the grey light"
+msgstr "Farallones bajo la luz gris"
+
+#: components/showcase-slider/component.php:16
+msgid "Rock towers, low cloud and the sound of the tide coming in."
+msgstr "Torres de roca, nubes bajas y el sonido de la marea que sube."
+
+#: components/showcase-slider/component.php:17
+msgid "Stop 3"
+msgstr "Parada 3"
+
+#: components/showcase-slider/component.php:17
+msgid "Along the green cliffs"
+msgstr "Por los acantilados verdes"
+
+#: components/showcase-slider/component.php:17
+msgid "A coastal trail with the ocean on one side all day long."
+msgstr "Un sendero costero con el océano a un lado todo el día."
+
+#: components/showcase-slider/component.php:18
+msgid "Stop 4"
+msgstr "Parada 4"
+
+#: components/showcase-slider/component.php:18
+msgid "The bay from above"
+msgstr "La bahía desde el aire"
+
+#: components/showcase-slider/component.php:18
+msgid "A short flight for a view of the whole curve of sand."
+msgstr "Un vuelo corto para ver toda la curva de arena."
+
+#: components/showcase-slider/component.php:19
+msgid "Stop 5"
+msgstr "Parada 5"
+
+#: components/showcase-slider/component.php:19
+msgid "When the sky turned violet"
+msgstr "Cuando el cielo se volvió violeta"
+
+#: components/showcase-slider/component.php:19
+msgid "The light went purple, and the beach went quiet."
+msgstr "La luz se volvió morada y la playa quedó en silencio."
+
+#: components/showcase-slider/component.php:20
+msgid "Stop 6"
+msgstr "Parada 6"
+
+#: components/showcase-slider/component.php:20
+#: components/thumb-gallery/component.php:23
+msgid "Waves under the palms"
+msgstr "Olas bajo las palmeras"
+
+#: components/showcase-slider/component.php:20
+msgid "The last day, the biggest swell, and nowhere else to be."
+msgstr "El último día, el mayor oleaje y ningún otro lugar donde estar."
+
+#: components/showcase-slider/component.php:97
+msgid "Showcase Slider"
+msgstr "Slider escaparate"
+
+#: components/showcase-slider/component.php:98
+msgid ""
+"Cover-flow slider: a wide slide in the centre, its neighbours dimmed and "
+"turned on both sides. The centre slide shows its text; click a side slide, "
+"drag or use the arrows."
+msgstr ""
+"Slider tipo cover flow: una diapositiva ancha en el centro y sus vecinas "
+"atenuadas y giradas a ambos lados. La diapositiva central muestra su texto; "
+"haz clic en una lateral, arrastra o usa las flechas."
+
+#: components/showcase-slider/component.php:112
+msgid "How visitors move between slides. The keyboard arrows always work."
+msgstr ""
+"Cómo pasan los visitantes de una diapositiva a otra. Las flechas del teclado"
+" siempre funcionan."
+
+#: components/showcase-slider/component.php:115
+msgid "Effect, transition and autoplay."
+msgstr "Efecto, transición y reproducción automática."
+
+#: components/showcase-slider/component.php:121
+#: components/showcase-slider/component.php:299
+#: components/showcase-slider/component.php:300
+#: components/showcase-slider/component.php:301
+#: components/showcase-slider/component.php:302
+msgid "Side slides"
+msgstr "Diapositivas laterales"
+
+#: components/showcase-slider/component.php:122
+msgid "The slides around the centre one."
+msgstr "Las diapositivas alrededor de la central."
+
+#: components/showcase-slider/component.php:139
+#: components/showcase-slider/component.php:327
+msgid "Label"
+msgstr "Etiqueta"
+
+#: components/showcase-slider/component.php:166
+msgid ""
+"Label: a bold prefix before the title (e.g. \"Day 1:\"). Link: used by the "
+"button, or by the whole centre slide when there is no button text. Focus: "
+"the part of the photo kept in view."
+msgstr ""
+"Etiqueta: un prefijo en negrita antes del título (p. ej., \"Día 1:\"). "
+"Enlace: lo usa el botón, o toda la diapositiva central cuando no hay texto "
+"de botón. Encuadre: la parte de la foto que se mantiene a la vista."
+
+#: components/showcase-slider/component.php:211
+msgid "Arrow position"
+msgstr "Posición de las flechas"
+
+#: components/showcase-slider/component.php:213
+msgid "On the slide"
+msgstr "Sobre la diapositiva"
+
+#: components/showcase-slider/component.php:213
+msgid "Screen edges"
+msgstr "Bordes de la pantalla"
+
+#: components/showcase-slider/component.php:215
+msgid "On the slide: on the edges of the centre slide."
+msgstr "Sobre la diapositiva: en los bordes de la diapositiva central."
+
+#: components/showcase-slider/component.php:228
+msgid "Click side slides"
+msgstr "Clic en las laterales"
+
+#: components/showcase-slider/component.php:228
+msgid "A click on a side slide brings it to the centre."
+msgstr "Un clic en una diapositiva lateral la lleva al centro."
+
+#: components/showcase-slider/component.php:234
+msgid "Effect"
+msgstr "Efecto"
+
+#: components/showcase-slider/component.php:236
+msgid "Cover flow"
+msgstr "Cover flow"
+
+#: components/showcase-slider/component.php:236
+msgid "Flat"
+msgstr "Plano"
+
+#: components/showcase-slider/component.php:238
+msgid ""
+"Cover flow turns the side slides in 3D. Flat only shrinks and dims them."
+msgstr ""
+"Cover flow gira las diapositivas laterales en 3D. Plano solo las encoge y "
+"atenúa."
+
+#: components/showcase-slider/component.php:258
+msgid "Glide"
+msgstr "Deslizar"
+
+#: components/showcase-slider/component.php:260
+msgid "Glide: the text slides in from the side. Rise: from below."
+msgstr "Deslizar: el texto entra desde el lado. Subir: desde abajo."
+
+#: components/showcase-slider/component.php:276
+msgid ""
+"After the last slide comes the first one again, and both sides are always "
+"filled."
+msgstr ""
+"Después de la última diapositiva vuelve la primera, y los dos lados están "
+"siempre ocupados."
+
+#: components/showcase-slider/component.php:282
+msgid "Centre slide width"
+msgstr "Ancho de la diapositiva central"
+
+#: components/showcase-slider/component.php:294
+msgid ""
+"Share of the width taken by the centre slide; the rest shows its neighbours."
+msgstr ""
+"Parte del ancho que ocupa la diapositiva central; el resto muestra sus "
+"vecinas."
+
+#: components/showcase-slider/component.php:297
+msgid "Space above and below the slides. The bullets sit in the bottom one."
+msgstr ""
+"Espacio encima y debajo de las diapositivas. Las viñetas quedan en el de "
+"abajo."
+
+#: components/showcase-slider/component.php:299
+msgid "Size of the side slides compared with the centre one."
+msgstr "Tamaño de las diapositivas laterales comparado con la central."
+
+#: components/showcase-slider/component.php:300
+msgid "How much the side slides fade into the background."
+msgstr "Cuánto se funden con el fondo las diapositivas laterales."
+
+#: components/showcase-slider/component.php:301
+msgid "Turn"
+msgstr "Giro"
+
+#: components/showcase-slider/component.php:301
+msgid "Angle of the side slides. Cover flow only."
+msgstr "Ángulo de las diapositivas laterales. Solo con Cover flow."
+
+#: components/showcase-slider/component.php:302
+msgid "Shadow under the slides."
+msgstr "Sombra bajo las diapositivas."
+
+#: components/showcase-slider/component.php:307
+msgid "Title font"
+msgstr "Fuente del título"
+
+#: components/showcase-slider/component.php:319
+msgid "Title weight"
+msgstr "Grosor del título"
+
+#: components/showcase-slider/component.php:323
+msgid "The label before the title is always bold."
+msgstr "La etiqueta antes del título siempre va en negrita."
+
+#: components/showcase-slider/component.php:331
+#: components/showcase-slider/component.php:335
+msgid "Text shade"
+msgstr "Sombreado del texto"
+
+#: components/showcase-slider/component.php:331
+msgid "Strength"
+msgstr "Intensidad"
+
+#: components/showcase-slider/component.php:331
+msgid "Dark gradient behind the text of the centre slide, for legibility."
+msgstr ""
+"Degradado oscuro detrás del texto de la diapositiva central, para que se lea"
+" bien."
+
+#: components/showcase-slider/component.php:336
+msgid "Shade color"
+msgstr "Color del sombreado"
+
+#: components/thumb-gallery/component.php:17
+msgid "Shells on the shore"
+msgstr "Conchas en la orilla"
+
+#: components/thumb-gallery/component.php:29
+msgid "Thumb Gallery"
+msgstr "Galería con miniaturas"
+
+#: components/thumb-gallery/component.php:30
+msgid ""
+"Large photo with a column of thumbnails on the right. Each photo can have "
+"its own reference image; with many, the column scrolls with arrows. Autoplay"
+" that pauses on hover."
+msgstr ""
+"Foto grande con una columna de miniaturas a la derecha. Cada foto puede "
+"tener su propia imagen de referencia; si hay muchas, la columna se desplaza "
+"con flechas. Reproducción automática que se pausa al pasar el cursor."
+
+#: components/thumb-gallery/component.php:60
+msgid "Reference"
+msgstr "Referencia"
+
+#: components/thumb-gallery/component.php:66
+msgid "Alt text"
+msgstr "Texto alternativo"
+
+#: components/thumb-gallery/component.php:69
+msgid ""
+"Reference: the small image on the right. Empty: a reduced copy of the photo "
+"is used."
+msgstr ""
+"Referencia: la imagen pequeña de la derecha. Vacío: se usa una copia "
+"reducida de la foto."
+
+#: components/thumb-gallery/component.php:105
+msgid "Thumbnail width"
+msgstr "Ancho de las miniaturas"
+
+#: components/thumb-gallery/component.php:122
+msgid "Photo / column gap"
+msgstr "Separación foto / columna"
+
+#: components/thumb-gallery/component.php:129
+msgid "Space between the large photo and the column."
+msgstr "Espacio entre la foto grande y la columna."
+
+#: components/thumb-gallery/component.php:139
+#: components/thumb-gallery/component.php:148
+#: components/thumb-gallery/component.php:160
+#: components/thumb-gallery/assets/thumb-gallery.js:132
+msgid "Thumbnails"
+msgstr "Miniaturas"
+
+#: components/thumb-gallery/component.php:140
+msgid "Shape"
+msgstr "Forma"
+
+#: components/thumb-gallery/component.php:142
+#: components/vertical-slider/component.php:176
+msgid "3:2"
+msgstr ""
+
+#: components/thumb-gallery/component.php:149
+msgid "Space between thumbnails"
+msgstr "Espacio entre miniaturas"
+
+#: components/thumb-gallery/component.php:161
+msgid "Thumbnail radius"
+msgstr "Radio de las miniaturas"
+
+#: components/thumb-gallery/component.php:173
+msgid "Photo radius"
+msgstr "Radio de la foto"
+
+#: components/thumb-gallery/component.php:185
+msgid "Photo fit"
+msgstr "Ajuste de la foto"
+
+#: components/thumb-gallery/component.php:194
+msgid "Selected color"
+msgstr "Color de la seleccionada"
+
+#: components/thumb-gallery/component.php:202
+msgid "Dim the others"
+msgstr "Atenuar las demás"
+
+#: components/thumb-gallery/component.php:209
+msgid "How much the unselected thumbnails fade."
+msgstr "Cuánto se atenúan las miniaturas no seleccionadas."
+
+#: components/thumb-gallery/component.php:227
+msgid ""
+"Moves to the next photo on its own. Pauses on hover and when off screen."
+msgstr ""
+"Pasa sola a la siguiente foto. Se pausa al pasar el cursor y cuando no está "
+"en pantalla."
+
+#: components/thumb-gallery/component.php:246
+msgid "Progress bar"
+msgstr "Barra de progreso"
+
+#: components/thumb-gallery/component.php:249
+msgid ""
+"Line on the active thumbnail showing the time left until the next photo."
+msgstr ""
+"Línea en la miniatura activa que muestra el tiempo que falta para la "
+"siguiente foto."
+
+#: components/thumb-gallery/component.php:256
+msgid "Fade duration"
+msgstr "Duración del fundido"
+
+#: components/vertical-slider/component.php:16
+msgid "Cove"
+msgstr "Cala"
+
+#: components/vertical-slider/component.php:17
+msgid "Stone"
+msgstr "Piedra"
+
+#: components/vertical-slider/component.php:18
+msgid "Dusk"
+msgstr "Ocaso"
+
+#: components/vertical-slider/component.php:46
+msgid "Vertical Slider"
+msgstr "Slider vertical"
+
+#: components/vertical-slider/component.php:47
+msgid ""
+"Vertical slider: a big title next to a stack of photos. Each slide moves the"
+" stack, rises the title letter by letter and fades to its own colors."
+msgstr ""
+"Slider vertical: un título grande junto a una pila de fotos. Cada "
+"diapositiva mueve la pila, hace subir el título letra a letra y cambia a sus"
+" propios colores."
+
+#: components/vertical-slider/component.php:54
+#: components/vertical-slider/component.php:228
+#: components/vertical-slider/component.php:240
+#: components/vertical-slider/component.php:253
+#: components/vertical-slider/component.php:265
+#: components/vertical-slider/component.php:273
+msgid "Photos"
+msgstr "Fotos"
+
+#: components/vertical-slider/component.php:54
+#: components/vertical-slider/component.php:147
+#: components/vertical-slider/component.php:281
+msgid "Buttons"
+msgstr "Botones"
+
+#: components/vertical-slider/component.php:57
+msgid "Order of the slides. Drag to reorder."
+msgstr "Orden de las diapositivas. Arrastra para reordenar."
+
+#: components/vertical-slider/component.php:65
+msgid "Used by slides without their own colors."
+msgstr "Lo usan las diapositivas sin colores propios."
+
+#: components/vertical-slider/component.php:103
+msgid ""
+"Title: a short word reads best. Background and text color: empty uses the "
+"colors of the Style tab."
+msgstr ""
+"Título: una palabra corta se lee mejor. Color de fondo y de texto: vacío usa"
+" los colores de la pestaña Estilo."
+
+#: components/vertical-slider/component.php:128
+msgid "Title position"
+msgstr "Posición del título"
+
+#: components/vertical-slider/component.php:132
+msgid "On phones the title always goes below the photos."
+msgstr "En móviles el título siempre va debajo de las fotos."
+
+#: components/vertical-slider/component.php:141
+msgid "\"1 / 5\" next to the buttons."
+msgstr "\"1 / 5\" junto a los botones."
+
+#: components/vertical-slider/component.php:156
+msgid "Photo width"
+msgstr "Ancho de las fotos"
+
+#: components/vertical-slider/component.php:163
+msgid "Relative to the slider width."
+msgstr "Respecto al ancho del slider."
+
+#: components/vertical-slider/component.php:174
+msgid "Photo ratio"
+msgstr "Proporción de las fotos"
+
+#: components/vertical-slider/component.php:178
+msgid "Every photo has the same size; the image fills it."
+msgstr "Todas las fotos tienen el mismo tamaño; la imagen las llena."
+
+#: components/vertical-slider/component.php:185
+msgid "Gap between photos"
+msgstr "Separación entre fotos"
+
+#: components/vertical-slider/component.php:186
+msgid "Side padding"
+msgstr "Relleno lateral"
+
+#: components/vertical-slider/component.php:187
+msgid "Long titles shrink to fit."
+msgstr "Los títulos largos se reducen para caber."
+
+#: components/vertical-slider/component.php:208
+msgid "Weight"
+msgstr "Grosor"
+
+#: components/vertical-slider/component.php:217
+msgid "Letter spacing"
+msgstr "Espaciado entre letras"
+
+#: components/vertical-slider/component.php:241
+msgid "Neighbour blur"
+msgstr "Desenfoque de las vecinas"
+
+#: components/vertical-slider/component.php:248
+msgid "Blur of the photos above and below the active one."
+msgstr "Desenfoque de las fotos encima y debajo de la activa."
+
+#: components/vertical-slider/component.php:254
+msgid "Neighbour tilt"
+msgstr "Inclinación de las vecinas"
+
+#: components/vertical-slider/component.php:274
+msgid "Zoom on hover"
+msgstr "Zoom al pasar el cursor"
+
+#: components/vertical-slider/component.php:282
+msgid "Button size"
+msgstr "Tamaño de los botones"
+
+#: components/vertical-slider/component.php:312
+msgid "Letter delay"
+msgstr "Retardo entre letras"
+
+#: components/vertical-slider/component.php:319
+msgid "Delay between the letters of the title as they rise."
+msgstr "Retardo entre las letras del título al subir."
+
+#: components/vertical-slider/component.php:336
+msgid ""
+"Scrolling over the slider changes slides. At the first and last slide "
+"(without Loop) the page scrolls again."
+msgstr ""
+"Desplazarse sobre el slider cambia de diapositiva. En la primera y la última"
+" (sin Bucle) la página vuelve a desplazarse."
+
+#: core/class-teora-admin.php:29
+msgid "Components"
+msgstr "Componentes"
+
+#: core/class-teora-admin.php:55 core/class-teora-admin.php:357
+#: core/class-teora-transfer.php:37 core/class-teora-transfer.php:87
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+#: core/class-teora-admin.php:165 core/class-teora-admin.php:361
+msgid "This instance does not exist."
+msgstr "Esta instancia no existe."
+
+#: core/class-teora-admin.php:176 core/class-teora-admin.php:209
+msgid "Component gallery"
+msgstr "Galería de componentes"
+
+#. translators: %d: number of saved instances.
+#: core/class-teora-admin.php:188
+#, php-format
+msgid "%d instance"
+msgid_plural "%d instances"
+msgstr[0] "%d instancia"
+msgstr[1] "%d instancias"
+
+#. translators: %s: search terms.
+#: core/class-teora-admin.php:221
+#, php-format
+msgid "Search results for: %s"
+msgstr "Resultados de búsqueda de: %s"
+
+#: core/class-teora-admin.php:236
+msgid "Add new"
+msgstr "Añadir nueva"
+
+#: core/class-teora-admin.php:237 core/class-teora-transfer.php:158
+msgid "Import"
+msgstr "Importar"
+
+#: core/class-teora-admin.php:244
+msgid "Search instances"
+msgstr "Buscar instancias"
+
+#. translators: %d: number of deleted instances.
+#: core/class-teora-admin.php:259
+#, php-format
+msgid "%d instance deleted."
+msgid_plural "%d instances deleted."
+msgstr[0] "%d instancia eliminada."
+msgstr[1] "%d instancias eliminadas."
+
+#: core/class-teora-admin.php:260
+msgid "Instance duplicated."
+msgstr "Instancia duplicada."
+
+#. translators: %d: number of imported instances.
+#: core/class-teora-admin.php:262
+#, php-format
+msgid "%d instance imported."
+msgid_plural "%d instances imported."
+msgstr[0] "%d instancia importada."
+msgstr[1] "%d instancias importadas."
+
+#: core/class-teora-admin.php:265
+msgid "This file is not a TeoraSlider export."
+msgstr "Este archivo no es una exportación de TeoraSlider."
+
+#: core/class-teora-admin.php:266
+msgid "The file has no instances of the components on this site."
+msgstr "El archivo no tiene instancias de los componentes de este sitio."
+
+#: core/class-teora-admin.php:283
+msgid "Breadcrumb"
+msgstr "Ruta de navegación"
+
+#: core/class-teora-admin.php:293
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: core/class-teora-admin.php:298
+msgid "Internal name"
+msgstr "Nombre interno"
+
+#: core/class-teora-admin.php:299
+msgid "Instance name"
+msgstr "Nombre de la instancia"
+
+#: core/class-teora-admin.php:302
+msgid "Slug"
+msgstr "Slug"
+
+#: core/class-teora-admin.php:306 core/class-teora-list-table.php:34
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: core/class-teora-admin.php:309 core/class-teora-list-table.php:134
+msgid "Copy"
+msgstr "Copiar"
+
+#: core/class-teora-admin.php:319
+msgid "Component"
+msgstr "Componente"
+
+#: core/class-teora-admin.php:323
+msgid "Reset"
+msgstr "Restablecer"
+
+#: core/class-teora-admin.php:329
+msgid "Preview"
+msgstr "Vista previa"
+
+#: core/class-teora-admin.php:382
+msgid "Not allowed."
+msgstr "No permitido."
+
+#: core/class-teora-admin.php:388
+msgid "Invalid component or instance."
+msgstr "Componente o instancia no válidos."
+
+#: core/class-teora-admin.php:392 core/class-teora-transfer.php:113
+#: core/assets/admin.js:657 core/assets/admin.js:761
+msgid "Untitled"
+msgstr "Sin título"
+
+#: core/class-teora-components.php:50 core/assets/blocks.js:209
+msgid "Content"
+msgstr "Contenido"
+
+#: core/class-teora-components.php:51
+msgid "Style"
+msgstr "Estilo"
+
+#: core/class-teora-components.php:52
+msgid "Advanced"
+msgstr "Avanzado"
+
+#: core/class-teora-components.php:58 core/assets/admin.js:52
+#: core/assets/blocks.js:18
+msgid "Desktop"
+msgstr "Escritorio"
+
+#: core/class-teora-components.php:59 core/assets/admin.js:52
+#: core/assets/blocks.js:18
+msgid "Tablet"
+msgstr "Tableta"
+
+#: core/class-teora-components.php:66 core/class-teora-components.php:78
+msgid "Visibility"
+msgstr "Visibilidad"
+
+#: core/class-teora-components.php:66
+msgid ""
+"Hide the whole component on some devices. Each list item can also be hidden "
+"on its own (Hide on)."
+msgstr ""
+"Oculta el componente entero en algunos dispositivos. Cada elemento de una "
+"lista también se puede ocultar por separado (Ocultar en)."
+
+#: core/class-teora-components.php:67 core/class-teora-components.php:79
+msgid "Attributes"
+msgstr "Atributos"
+
+#: core/class-teora-components.php:67
+msgid ""
+"CSS ID and classes of the component wrapper, for your own styles or anchors."
+msgstr ""
+"ID y clases CSS del contenedor del componente, para tus propios estilos o "
+"anclas."
+
+#: core/class-teora-components.php:81
+msgid "Hide on Desktop"
+msgstr "Ocultar en escritorio"
+
+#: core/class-teora-components.php:82
+msgid "Hide on Tablet"
+msgstr "Ocultar en tableta"
+
+#: core/class-teora-components.php:83
+msgid "Hide on Mobile"
+msgstr "Ocultar en móvil"
+
+#: core/class-teora-components.php:100
+msgid "CSS ID"
+msgstr "ID CSS"
+
+#: core/class-teora-components.php:110
+msgid "CSS classes"
+msgstr "Clases CSS"
+
+#: core/class-teora-components.php:114
+msgid "Separate classes with spaces."
+msgstr "Separa las clases con espacios."
+
+#: core/class-teora-components.php:194
+msgid "Hide on"
+msgstr "Ocultar en"
+
+#: core/class-teora-elementor-widget.php:105
+msgid "— Choose an instance —"
+msgstr "— Elige una instancia —"
+
+#: core/class-teora-elementor-widget.php:110
+#: core/class-teora-elementor-widget.php:114
+msgid "Source"
+msgstr "Origen"
+
+#: core/class-teora-elementor-widget.php:118
+msgid "Custom"
+msgstr "Personalizado"
+
+#: core/class-teora-elementor-widget.php:119
+#: core/class-teora-elementor-widget.php:127
+msgid "Instance"
+msgstr "Instancia"
+
+#. translators: %s: URL of the instance list.
+#: core/class-teora-elementor-widget.php:140
+#, php-format
+msgid ""
+"Uses the saved settings of the instance. <a href=\"%s\" target=\"_blank\" "
+"rel=\"noopener\">Edit instances</a>"
+msgstr ""
+"Usa los ajustes guardados de la instancia. <a href=\"%s\" target=\"_blank\" "
+"rel=\"noopener\">Editar instancias</a>"
+
+#: core/class-teora-elementor-widget.php:402
+msgid "TeoraSlider: choose an instance."
+msgstr "TeoraSlider: elige una instancia."
+
+#. translators: %s: instance slug.
+#: core/class-teora-elementor-widget.php:404
+#, php-format
+msgid "TeoraSlider: the instance \"%s\" no longer exists. Choose another one."
+msgstr "TeoraSlider: la instancia \"%s\" ya no existe. Elige otra."
+
+#: core/class-teora-instances.php:24
+msgid "TeoraSlider instances"
+msgstr "Instancias de TeoraSlider"
+
+#: core/class-teora-instances.php:25
+msgid "TeoraSlider instance"
+msgstr "Instancia de TeoraSlider"
+
+#. translators: %s: name of the duplicated instance.
+#: core/class-teora-instances.php:122
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (copia)"
+
+#: core/class-teora-list-table.php:35
+msgid "Author"
+msgstr "Autor"
+
+#: core/class-teora-list-table.php:36
+msgid "Date"
+msgstr "Fecha"
+
+#: core/class-teora-list-table.php:49 core/class-teora-list-table.php:112
+msgid "Export"
+msgstr "Exportar"
+
+#: core/class-teora-list-table.php:50 core/class-teora-list-table.php:118
+#: core/assets/admin.js:682 core/assets/admin.js:781 core/assets/admin.js:827
+msgid "Delete"
+msgstr "Eliminar"
+
+#: core/class-teora-list-table.php:86
+msgid "No instances found."
+msgstr "No se han encontrado instancias."
+
+#. translators: %s: instance name.
+#: core/class-teora-list-table.php:103
+#, php-format
+msgid "Select %s"
+msgstr "Seleccionar %s"
+
+#: core/class-teora-list-table.php:110 core/assets/admin.js:754
+#: core/assets/admin.js:774
+msgid "Edit"
+msgstr "Editar"
+
+#: core/class-teora-list-table.php:111
+msgid "Duplicate"
+msgstr "Duplicar"
+
+#. translators: %s: instance name.
+#: core/class-teora-list-table.php:117
+#, php-format
+msgid "Delete \"%s\"? Shortcodes that use it will stop showing."
+msgstr "¿Eliminar \"%s\"? Los shortcodes que la usan dejarán de mostrarse."
+
+#: core/class-teora-list-table.php:145
+msgid "Created"
+msgstr "Creada"
+
+#. translators: %s: date of the last change.
+#: core/class-teora-list-table.php:148
+#, php-format
+msgid "Modified %s"
+msgstr "Modificada %s"
+
+#. translators: %s: instance slug from the shortcode.
+#: core/class-teora-shortcodes.php:39
+#, php-format
+msgid "the instance \"%s\" does not exist."
+msgstr "la instancia \"%s\" no existe."
+
+#: core/class-teora-transfer.php:65
+msgid "There is nothing to export."
+msgstr "No hay nada que exportar."
+
+#: core/class-teora-transfer.php:156
+msgid ""
+"Choose a JSON file exported from TeoraSlider. Its instances are added as new"
+" ones; nothing is replaced."
+msgstr ""
+"Elige un archivo JSON exportado desde TeoraSlider. Sus instancias se añaden "
+"como nuevas; no se reemplaza nada."
+
+#: core/class-teora-transfer.php:159
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: components/before-after/assets/before-after.js:94
+msgid "Before and after comparison"
+msgstr "Comparación de antes y después"
+
+#: components/card-slider/assets/card-slider.js:155
+#: components/depth-carousel/assets/depth-carousel.js:139
+#: components/gallery-grid/assets/gallery-grid.js:710
+#: components/vertical-slider/assets/vertical-slider.js:181
+msgid "Previous"
+msgstr "Anterior"
+
+#: components/card-slider/assets/card-slider.js:159
+#: components/depth-carousel/assets/depth-carousel.js:143
+#: components/gallery-grid/assets/gallery-grid.js:711
+#: components/vertical-slider/assets/vertical-slider.js:177
+msgid "Next"
+msgstr "Siguiente"
+
+#: components/card-slider/assets/card-slider.js:193
+msgid "Add images to the slider."
+msgstr "Añade imágenes al slider."
+
+#. translators: %d: card number.
+#: components/expand-cards/assets/expand-cards.js:246
+#, js-format
+msgid "Card %d"
+msgstr "Tarjeta %d"
+
+#: components/full-width-slider/assets/full-width-slider.js:214
+#: components/showcase-slider/assets/showcase-slider.js:201
+msgid "Previous slide"
+msgstr "Diapositiva anterior"
+
+#: components/full-width-slider/assets/full-width-slider.js:218
+#: components/showcase-slider/assets/showcase-slider.js:205
+msgid "Next slide"
+msgstr "Diapositiva siguiente"
+
+#: components/full-width-slider/assets/full-width-slider.js:222
+#: components/showcase-slider/assets/showcase-slider.js:209
+msgid "Choose a slide"
+msgstr "Elige una diapositiva"
+
+#. translators: 1: slide number, 2: number of slides.
+#: components/full-width-slider/assets/full-width-slider.js:266
+#: components/showcase-slider/assets/showcase-slider.js:251
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d de %2$d"
+
+#. translators: %d: slide number.
+#: components/full-width-slider/assets/full-width-slider.js:308
+#: components/showcase-slider/assets/showcase-slider.js:315
+#, js-format
+msgid "Go to slide %d"
+msgstr "Ir a la diapositiva %d"
+
+#. translators: 1: slide number, 2: number of slides.
+#: components/full-width-slider/assets/full-width-slider.js:389
+#: components/showcase-slider/assets/showcase-slider.js:406
+#, js-format
+msgid "Slide %1$d of %2$d"
+msgstr "Diapositiva %1$d de %2$d"
+
+#: components/gallery-grid/assets/gallery-grid.js:233
+msgid "Filter images by category"
+msgstr "Filtrar imágenes por categoría"
+
+#. translators: %s: image title.
+#: components/gallery-grid/assets/gallery-grid.js:476
+#, js-format
+msgid "View %s"
+msgstr "Ver %s"
+
+#: components/gallery-grid/assets/gallery-grid.js:476
+msgid "View image"
+msgstr "Ver imagen"
+
+#: components/gallery-grid/assets/gallery-grid.js:687
+msgid "Image viewer"
+msgstr "Visor de imágenes"
+
+#: components/gallery-grid/assets/gallery-grid.js:709 core/assets/admin.js:774
+msgid "Close"
+msgstr "Cerrar"
+
+#: components/hero-slideshow/assets/hero-slideshow.js:172
+msgid "Previous photo"
+msgstr "Foto anterior"
+
+#: components/hero-slideshow/assets/hero-slideshow.js:187
+msgid "Next photo"
+msgstr "Foto siguiente"
+
+#: components/hero-slideshow/assets/hero-slideshow.js:412
+msgid "Pause slideshow"
+msgstr "Pausar la presentación"
+
+#: components/hero-slideshow/assets/hero-slideshow.js:412
+msgid "Play slideshow"
+msgstr "Reproducir la presentación"
+
+#: components/hover-mask/assets/hover-mask.js:97
+msgid "Hover mask"
+msgstr "Máscara al pasar el cursor"
+
+#: components/hover-mask/assets/hover-mask.js:151
+msgid "Background media"
+msgstr "Medio de fondo"
+
+#: components/hover-mask/assets/hover-mask.js:152
+msgid "Foreground media"
+msgstr "Medio superior"
+
+#. translators: %d: slide number.
+#: components/showcase-slider/assets/showcase-slider.js:267
+#, js-format
+msgid "Slide %d"
+msgstr "Diapositiva %d"
+
+#: components/thumb-gallery/assets/thumb-gallery.js:140
+msgid "Show previous thumbnails"
+msgstr "Mostrar las miniaturas anteriores"
+
+#: components/thumb-gallery/assets/thumb-gallery.js:141
+msgid "Show more thumbnails"
+msgstr "Mostrar más miniaturas"
+
+#. translators: 1: image number, 2: number of images.
+#: components/thumb-gallery/assets/thumb-gallery.js:187
+#, js-format
+msgid "Image %1$d of %2$d"
+msgstr "Imagen %1$d de %2$d"
+
+#: core/assets/admin.js:15
+msgid "Copied"
+msgstr "Copiado"
+
+#: core/assets/admin.js:15
+msgid "Error"
+msgstr "Error"
+
+#: core/assets/admin.js:96
+msgid "New instance"
+msgstr "Nueva instancia"
+
+#: core/assets/admin.js:124
+msgid "Unsaved"
+msgstr "Sin guardar"
+
+#: core/assets/admin.js:129
+msgid "Saving…"
+msgstr "Guardando…"
+
+#: core/assets/admin.js:141 core/assets/admin.js:153
+msgid "Could not save"
+msgstr "No se pudo guardar"
+
+#: core/assets/admin.js:150
+msgid "Saved"
+msgstr "Guardado"
+
+#. translators: %s: list of devices.
+#: core/assets/admin.js:175
+#, js-format
+msgid "Hidden on %s"
+msgstr "Oculto en %s"
+
+#: core/assets/admin.js:264
+msgid "On"
+msgstr "Sí"
+
+#: core/assets/admin.js:264
+msgid "Off"
+msgstr "No"
+
+#: core/assets/admin.js:271 core/assets/admin.js:524
+msgid "Choose from the media library"
+msgstr "Elegir de la biblioteca de medios"
+
+#: core/assets/admin.js:272 core/assets/admin.js:525 core/assets/blocks.js:108
+#: core/assets/blocks.js:154 core/assets/blocks.js:191
+msgid "Remove"
+msgstr "Quitar"
+
+#: core/assets/admin.js:282
+msgid "Use this file"
+msgstr "Usar este archivo"
+
+#: core/assets/admin.js:418
+msgid "Add images from the media library"
+msgstr "Añadir imágenes desde la biblioteca de medios"
+
+#: core/assets/admin.js:419
+msgid "Add"
+msgstr "Añadir"
+
+#: core/assets/admin.js:450
+msgid "and"
+msgstr "y"
+
+#. translators: %d: position of the item in the list.
+#: core/assets/admin.js:453
+#, js-format
+msgid "item %d"
+msgstr "elemento %d"
+
+#: core/assets/admin.js:461
+msgid "Add to the gallery"
+msgstr "Añadir a la galería"
+
+#: core/assets/admin.js:474 core/assets/admin.js:677
+msgid "Change image"
+msgstr "Cambiar imagen"
+
+#: core/assets/admin.js:476 core/assets/admin.js:550
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: core/assets/admin.js:577
+msgid "Default"
+msgstr "Por defecto"
+
+#: core/assets/admin.js:579
+msgid "Clear"
+msgstr "Borrar"
+
+#: core/assets/admin.js:687
+msgid "Done"
+msgstr "Hecho"
+
+#: core/assets/admin.js:708
+msgid "Drag to reorder (or ↑ ↓)"
+msgstr "Arrastra para reordenar (o ↑ ↓)"
+
+#. translators: %s: item name.
+#: core/assets/admin.js:710
+#, js-format
+msgid "Move %s"
+msgstr "Mover %s"
+
+#. translators: %s: item name.
+#: core/assets/admin.js:783
+#, js-format
+msgid "Delete %s"
+msgstr "Eliminar %s"
+
+#: core/assets/admin.js:796
+msgid "No items yet."
+msgstr "Todavía no hay elementos."
+
+#. translators: %s: item name or the list of its fields.
+#: core/assets/admin.js:814
+#, js-format
+msgid "Edit %s"
+msgstr "Editar %s"
+
+#: core/assets/admin.js:823
+msgid "Move up"
+msgstr "Subir"
+
+#: core/assets/admin.js:824
+msgid "Move down"
+msgstr "Bajar"
+
+#. translators: %s: list of the photo's fields.
+#: core/assets/admin.js:841
+#, js-format
+msgid "Click a photo to edit its %s."
+msgstr "Haz clic en una foto para editar: %s."
+
+#: core/assets/admin.js:842
+msgid "No images yet."
+msgstr "Todavía no hay imágenes."
+
+#. translators: %d: number of items.
+#: core/assets/admin.js:920
+#, js-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d elemento"
+msgstr[1] "%d elementos"
+
+#: core/assets/admin.js:959
+msgid "Reset this tab"
+msgstr "Restablecer esta pestaña"
+
+#. translators: %d: zoom percentage.
+#: core/assets/admin.js:990
+#, js-format
+msgid "shown at %d%%"
+msgstr "vista al %d%%"
+
+#. translators: %s: device name.
+#: core/assets/admin.js:1020
+#, js-format
+msgid "Hidden on %s · Advanced tab"
+msgstr "Oculto en %s · pestaña Avanzado"
+
+#: core/assets/admin.js:1026
+msgid "New · unsaved"
+msgstr "Nueva · sin guardar"
+
+#: core/assets/blocks.js:107
+msgid "Change"
+msgstr "Cambiar"
+
+#: core/assets/blocks.js:107
+msgid "Select"
+msgstr "Seleccionar"
+
+#. translators: %s: field name.
+#: core/assets/blocks.js:153
+#, js-format
+msgid "Change %s"
+msgstr "Cambiar %s"
+
+#: core/assets/admin.js core/class-teora-admin.php
+msgid "Enter an internal name before saving."
+msgstr "Escribe un nombre interno antes de guardar."
+
+#: core/assets/admin.js
+msgid "Save changes first: the shortcode works once the instance is saved."
+msgstr ""
+"Guarda los cambios primero: el shortcode funciona una vez que la instancia "
+"está guardada."
+
+#: core/assets/admin.js
+msgid "Save first"
+msgstr "Guarda primero"
+
+#: components/showcase-slider/component.php
+msgid ""
+"Empty: no background, the page shows through and the side slides fade "
+"instead."
+msgstr ""
+"Vacío: sin fondo, se ve la página detrás y las diapositivas laterales se "
+"desvanecen."

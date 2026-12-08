@@ -1,0 +1,124 @@
+/*
+ * Hover Mask text layer (render.php). Neutral: every color comes from a
+ * control through a CSS variable on the container, and fonts are inherited
+ * from the theme. A theme can override any of them, e.g.
+ *   .teora-hm-content { --teora-hm-text: #F5F1EA; --teora-hm-title-size: 72px; }
+ * Responsive values follow the window (media queries, same cuts as
+ * Teora.breakpoint). In the Teora admin preview the script sets
+ * data-teora-bp from the simulated device instead.
+ */
+.teora-hover-mask { position: relative; overflow: hidden; display: flex; }
+
+.teora-hm-content {
+	--_teora-hm-title-size: var(--teora-hm-title-size-p);
+	--_teora-hm-max-width: var(--teora-hm-max-width-p);
+	position: relative;
+	z-index: 1;
+	flex: 1 1 auto;
+	min-width: 0;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+	padding: 48px 24px;
+	color: var(--teora-hm-text);
+	font-family: inherit;
+	text-align: left;
+	pointer-events: none; /* the effect underneath keeps the mouse */
+}
+.teora-hm-content::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background: var(--teora-hm-overlay-color);
+	opacity: var(--teora-hm-overlay);
+	pointer-events: none;
+}
+.teora-hm-v-top { justify-content: flex-start; }
+.teora-hm-v-bottom { justify-content: flex-end; }
+.teora-hm-align-center { align-items: center; text-align: center; }
+
+.teora-hm-inner { width: 100%; max-width: var(--teora-hm-max-width, var(--_teora-hm-max-width)); }
+.teora-hm-content .teora-hm-inner > * { margin: 0; padding: 0; color: inherit; font-family: inherit; }
+.teora-hm-content .teora-hm-inner > * + .teora-hm-title { margin-top: 16px; }
+.teora-hm-content .teora-hm-inner > * + .teora-hm-text { margin-top: 20px; }
+.teora-hm-content .teora-hm-inner > * + .teora-hm-actions { margin-top: 32px; }
+
+.teora-hm-content .teora-hm-eyebrow {
+	color: var(--teora-hm-eyebrow);
+	opacity: 0.8;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: 0.24em;
+	text-transform: uppercase;
+}
+.teora-hm-content .teora-hm-title {
+	font-size: var(--teora-hm-title-size, var(--_teora-hm-title-size));
+	font-weight: 500;
+	line-height: 1.08;
+	overflow-wrap: break-word;
+}
+.teora-hm-content .teora-hm-text { font-size: 16px; line-height: 1.6; opacity: 0.85; overflow-wrap: break-word; }
+
+.teora-hm-content a,
+.teora-hm-content button { pointer-events: auto; }
+.teora-hm-content .teora-hm-btn,
+.teora-hm-content .teora-hm-btn:hover,
+.teora-hm-content .teora-hm-btn:focus {
+	display: inline-block;
+	max-width: 100%;
+	box-sizing: border-box;
+	padding: 14px 28px;
+	border: 0;
+	border-radius: 6px;
+	background: var(--teora-hm-btn-bg);
+	color: var(--teora-hm-btn-color);
+	font-family: inherit;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+.teora-hm-content .teora-hm-btn:hover { opacity: 0.9; }
+
+@media (min-width: 768px) {
+	.teora-hm-content {
+		--_teora-hm-title-size: var(--teora-hm-title-size-t);
+		--_teora-hm-max-width: var(--teora-hm-max-width-t);
+		padding: 64px 48px;
+	}
+	.teora-hm-content .teora-hm-text { font-size: 18px; }
+}
+@media (min-width: 1025px) {
+	.teora-hm-content {
+		--_teora-hm-title-size: var(--teora-hm-title-size-d);
+		--_teora-hm-max-width: var(--teora-hm-max-width-d);
+		padding: 64px;
+	}
+}
+
+/* Set by the script: on the site it matches the media queries above; in the
+   admin preview it is the simulated device. */
+.teora-hover-mask[data-teora-bp="phone"] .teora-hm-content {
+	--_teora-hm-title-size: var(--teora-hm-title-size-p);
+	--_teora-hm-max-width: var(--teora-hm-max-width-p);
+	padding: 48px 24px;
+}
+.teora-hover-mask[data-teora-bp="phone"] .teora-hm-content .teora-hm-text { font-size: 16px; }
+.teora-hover-mask[data-teora-bp="tablet"] .teora-hm-content {
+	--_teora-hm-title-size: var(--teora-hm-title-size-t);
+	--_teora-hm-max-width: var(--teora-hm-max-width-t);
+	padding: 64px 48px;
+}
+.teora-hover-mask[data-teora-bp="tablet"] .teora-hm-content .teora-hm-text { font-size: 18px; }
+.teora-hover-mask[data-teora-bp="desktop"] .teora-hm-content {
+	--_teora-hm-title-size: var(--teora-hm-title-size-d);
+	--_teora-hm-max-width: var(--teora-hm-max-width-d);
+	padding: 64px;
+}
+.teora-hover-mask[data-teora-bp="desktop"] .teora-hm-content .teora-hm-text { font-size: 18px; }
